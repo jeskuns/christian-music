@@ -1,0 +1,522 @@
+[
+  {
+    "rank": "1",
+    "name": "常用诗歌本",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/hymns-book.html"
+  },
+  {
+    "rank": "3",
+    "name": "华人创作",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/inland.html"
+  },
+  {
+    "rank": "4",
+    "name": "经典单曲",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/classic-collection.html"
+  },
+  {
+    "rank": "6",
+    "name": "纯音乐",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/instrumental-music.html"
+  },
+  {
+    "rank": "7",
+    "name": "小羊诗歌",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/lamb-music.html"
+  },
+  {
+    "rank": "12",
+    "name": "亚萨",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/ya-sa.html"
+  },
+  {
+    "rank": "16",
+    "name": "古典传统圣乐",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/classic-hymns.html"
+  },
+  {
+    "rank": "18",
+    "name": "颂赞创作诗歌",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/song-zan-chuang-zuo.html"
+  },
+  {
+    "rank": "21",
+    "name": "圣之美音乐",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/szm-music.html"
+  },
+  {
+    "rank": "23",
+    "name": "经文诗歌",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/bible-hymns.html"
+  },
+  {
+    "rank": "24",
+    "name": "祝瑞莲",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/josie-chu.html"
+  },
+  {
+    "rank": "26",
+    "name": "烈焰新歌",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/337.html"
+  },
+  {
+    "rank": "27",
+    "name": "杨航",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/yang-hang.html"
+  },
+  {
+    "rank": "28",
+    "name": "更多专辑",
+    "missing": [
+      "地区",
+      "创建时间",
+      "信仰派别",
+      "流派"
+    ],
+    "url": "https://www.j51.net/artist/more.html"
+  },
+  {
+    "rank": "29",
+    "name": "宝座乐团",
+    "missing": [
+      "地区"
+    ],
+    "url": "https://www.j51.net/artist/throne-worship.html"
+  },
+  {
+    "rank": "32",
+    "name": "顾明明",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/gu-ming-ming.html"
+  },
+  {
+    "rank": "35",
+    "name": "华人的敬拜赞美",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/all-chinese-praise-worship.html"
+  },
+  {
+    "rank": "36",
+    "name": "英语诗歌",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/english.html"
+  },
+  {
+    "rank": "37",
+    "name": "华语群星",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/various-artists-cn.html"
+  },
+  {
+    "rank": "38",
+    "name": "JS敬拜团",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/js-music.html"
+  },
+  {
+    "rank": "42",
+    "name": "巫启贤",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/wu-qi-xian.html"
+  },
+  {
+    "rank": "43",
+    "name": "天匙敬拜",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/keys-of-worship.html"
+  },
+  {
+    "rank": "44",
+    "name": "圣以琳音乐事工",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/holy-elim.html"
+  },
+  {
+    "rank": "45",
+    "name": "Dongye",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/497.html"
+  },
+  {
+    "rank": "47",
+    "name": "有声读物",
+    "missing": [
+      "地区",
+      "创建时间",
+      "信仰派别",
+      "流派"
+    ],
+    "url": "https://www.j51.net/artist/audio-books.html"
+  },
+  {
+    "rank": "48",
+    "name": "野地百合",
+    "missing": [
+      "地区"
+    ],
+    "url": "https://www.j51.net/artist/the-lily-of-wild.html"
+  },
+  {
+    "rank": "49",
+    "name": "耶希亚",
+    "missing": [
+      "地区"
+    ],
+    "url": "https://www.j51.net/artist/jha.html"
+  },
+  {
+    "rank": "50",
+    "name": "雅歌谷音乐事工",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/367.html"
+  },
+  {
+    "rank": "51",
+    "name": "新歌颂扬",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/xin-ge-song-yang.html"
+  },
+  {
+    "rank": "52",
+    "name": "韩语诗歌",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/korean-worship.html"
+  },
+  {
+    "rank": "54",
+    "name": "天约敬拜",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/tian-yue.html"
+  },
+  {
+    "rank": "55",
+    "name": "港台群星",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/hktw-music.html"
+  },
+  {
+    "rank": "56",
+    "name": "孙媛",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/sun-yuan.html"
+  },
+  {
+    "rank": "57",
+    "name": "基石音乐",
+    "missing": [
+      "地区"
+    ],
+    "url": "https://www.j51.net/artist/j-stone.html"
+  },
+  {
+    "rank": "59",
+    "name": "圣歌特赞队",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/the-hymn-squad.html"
+  },
+  {
+    "rank": "61",
+    "name": "王玉根诗歌",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/452.html"
+  },
+  {
+    "rank": "62",
+    "name": "浇灌的园子",
+    "missing": [
+      "地区"
+    ],
+    "url": "https://www.j51.net/artist/well-watered-garden.html"
+  },
+  {
+    "rank": "69",
+    "name": "中华祈祷院敬拜赞美",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/ccpm.html"
+  },
+  {
+    "rank": "71",
+    "name": "圣诞系列",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/christmas.html"
+  },
+  {
+    "rank": "73",
+    "name": "佳音",
+    "missing": [
+      "地区"
+    ],
+    "url": "https://www.j51.net/artist/jia-yin.html"
+  },
+  {
+    "rank": "74",
+    "name": "大卫音乐",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/david-music.html"
+  },
+  {
+    "rank": "75",
+    "name": "沙漠之花",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/sha-mo-zhi-hua.html"
+  },
+  {
+    "rank": "76",
+    "name": "传神基金会",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/chuan-shen-ji-jin-hui.html"
+  },
+  {
+    "rank": "78",
+    "name": "恩多音乐",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/373.html"
+  },
+  {
+    "rank": "79",
+    "name": "Music 2000",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/m2k.html"
+  },
+  {
+    "rank": "80",
+    "name": "苏怀(熙熙)",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/343.html"
+  },
+  {
+    "rank": "82",
+    "name": "王璜青",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/510.html"
+  },
+  {
+    "rank": "83",
+    "name": "大觉醒敬拜团",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/great-awakening-ministries.html"
+  },
+  {
+    "rank": "84",
+    "name": "音爱而生音乐事工",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/music-and-love.html"
+  },
+  {
+    "rank": "86",
+    "name": "唤醒敬拜团",
+    "missing": [
+      "地区"
+    ],
+    "url": "https://www.j51.net/artist/383.html"
+  },
+  {
+    "rank": "87",
+    "name": "圣洁·光敬拜团",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/421.html"
+  },
+  {
+    "rank": "88",
+    "name": "丰盛敬拜团",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/fsworship.html"
+  },
+  {
+    "rank": "89",
+    "name": "杨沐恩",
+    "missing": [
+      "地区"
+    ],
+    "url": "https://www.j51.net/artist/yang-mu-en.html"
+  },
+  {
+    "rank": "90",
+    "name": "和散那新歌",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/hosanna.html"
+  },
+  {
+    "rank": "92",
+    "name": "以色列",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/jewish.html"
+  },
+  {
+    "rank": "93",
+    "name": "细拉之声",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/436.html"
+  },
+  {
+    "rank": "94",
+    "name": "WOW",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/wow.html"
+  },
+  {
+    "rank": "95",
+    "name": "客西马尼",
+    "missing": [
+      "地区",
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/gethsemane.html"
+  },
+  {
+    "rank": "97",
+    "name": "白子音乐",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/bai-zi-music.html"
+  },
+  {
+    "rank": "99",
+    "name": "晨星音乐事工",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/morning-star-music-service.html"
+  },
+  {
+    "rank": "100",
+    "name": "玻璃海乐团",
+    "missing": [
+      "创建时间"
+    ],
+    "url": "https://www.j51.net/artist/worship-nations.html"
+  }
+]
