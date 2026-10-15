@@ -20,5 +20,6 @@ jobs:
         run: npx --yes wrangler@latest pages deploy "林前基督教音乐" --project-name="jeskuns-christian-music" --commit-dirty=true
         env:
           LANG: C.UTF-8
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_EMAIL: ${{ secrets.CLOUDFLARE_EMAIL }}
+          CLOUDFLARE_API_KEY: ${{ secrets.CLOUDFLARE_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
