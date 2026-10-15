@@ -1,0 +1,6 @@
+name = "christian-music"
+compatibility_date = "2026-10-15"
+
+[assets]
+directory = "."
+exclude = [".git", ".github", ".wrangler", "node_modules", "wrangler.toml"]
