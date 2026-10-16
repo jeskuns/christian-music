@@ -2,7 +2,11 @@
   const A = window.ARTISTS || [];
   const view = document.getElementById('view');
   const searchEl = document.getElementById('search');
+  const searchWrap = document.getElementById('searchWrap');
   const esc = s => (s == null ? '' : String(s));
+
+  let currentTab = 'home';   // home | eastwest | ranking
+  let prevTab = 'home';      // 进入详情前的标签，用于返回
 
   function avatarHTML(a, cls) {
     if (a.avatar) return `<img src="${esc(a.avatar)}" alt="${esc(a.name)}">`;
@@ -20,7 +24,9 @@
     if (!list.length) return '';
     return `<section><h2 class="st">${title}</h2><div class="grid">${list.map(card).join('')}</div></section>`;
   }
-  function home(q) {
+
+  // Top 100 音乐人（含搜索）
+  function ranking(q) {
     if (q) {
       const t = q.toLowerCase();
       const list = A.filter(a => (a.name + ' ' + a.genre + ' ' + a.region + ' ' + a.affiliation).toLowerCase().includes(t));
@@ -33,6 +39,26 @@
          + section('🎵 中坚力量 · 11–50', mid)
          + section('🌟 更多音乐人 · 51–100', rest);
   }
+
+  // 三个页面
+  function renderTab() {
+    if (currentTab === 'home') {
+      view.innerHTML = (window.History && window.History.render) ? window.History.render() : '';
+    } else if (currentTab === 'eastwest') {
+      view.innerHTML = (window.EASTWEST && window.EASTWEST.render) ? window.EASTWEST.render() : '';
+    } else {
+      view.innerHTML = ranking(searchEl.value.trim());
+    }
+    window.scrollTo(0, 0);
+  }
+
+  function setTab(tab) {
+    currentTab = tab;
+    document.querySelectorAll('.cm-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    if (searchWrap) searchWrap.hidden = (tab !== 'ranking');
+    renderTab();
+  }
+
   function metaItem(k, v) { return v ? `<div class="m"><div class="k">${k}</div><div class="v">${esc(v)}</div></div>` : ''; }
   function detail(rank) {
     const a = A.find(x => x.rank === rank);
@@ -64,24 +90,36 @@
     </div>`;
   }
   function renderDetail(rank) {
+    prevTab = currentTab;
     view.innerHTML = detail(rank);
     view.className = 'detail-page';
     window.scrollTo(0, 0);
   }
   function renderHome() {
     view.className = '';
-    view.innerHTML = home(searchEl.value.trim());
+    renderTab();
   }
   function router() {
     const m = location.hash.match(/^#\/a\/(\d+)$/);
     if (m) renderDetail(parseInt(m[1], 10));
     else renderHome();
   }
+
   view.addEventListener('click', e => {
-    const card = e.target.closest('a.card');
-    if (card) {
+    const flow = e.target.closest('.h-flow-item');
+    if (flow) {
+      const el = document.getElementById(flow.dataset.target);
+      if (el) {
+        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        el.classList.add('h-flash');
+        setTimeout(() => el.classList.remove('h-flash'), 1500);
+      }
+      return;
+    }
+    const cardEl = e.target.closest('a.card');
+    if (cardEl) {
       e.preventDefault();
-      const r = parseInt(card.dataset.rank, 10);
+      const r = parseInt(cardEl.dataset.rank, 10);
       renderDetail(r);
       if (location.hash !== '#/a/' + r) location.hash = '#/a/' + r;
       return;
@@ -89,8 +127,8 @@
     const back = e.target.closest('a.back');
     if (back) {
       e.preventDefault();
-      if (location.hash !== '') location.hash = '';
-      else renderHome();
+      location.hash = '';
+      setTab(prevTab);
       return;
     }
     const al = e.target.closest('.album');
@@ -113,11 +151,19 @@
       panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     }
   });
-  searchEl.addEventListener('input', () => { if (!location.hash) renderHome(); });
+
+  // 顶部标签导航
+  document.querySelectorAll('.cm-tab').forEach(btn => {
+    btn.addEventListener('click', () => {
+      location.hash = '';
+      setTab(btn.dataset.tab);
+    });
+  });
+
+  searchEl.addEventListener('input', () => {
+    if (currentTab !== 'ranking') setTab('ranking');
+    else renderTab();
+  });
   window.addEventListener('hashchange', router);
   router();
-  document.addEventListener('click', e => {
-    const s = e.target.closest('.song');
-    if (s) s.classList.toggle('on');
-  });
 })();

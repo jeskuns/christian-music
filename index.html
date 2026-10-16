@@ -3,22 +3,33 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>林前基督教音乐 · Top 100</title>
+<title>林前基督教音乐 · 敬拜诗歌两千年 · 中西方脉络 · Top 100</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<nav class="cm-topnav">
+  <div class="cm-brand">♪ 林前基督教音乐</div>
+  <div class="cm-tabs">
+    <button class="cm-tab active" data-tab="home">敬拜诗歌两千年</button>
+    <button class="cm-tab" data-tab="eastwest">中西方发展脉络</button>
+    <button class="cm-tab" data-tab="ranking">Top 100 音乐人</button>
+  </div>
+</nav>
 <header class="hero">
   <div class="hero-inner">
     <h1>林前基督教音乐</h1>
     <p class="sub">华语与全球基督教音乐人排行榜 · Top 100</p>
-    <div class="search-wrap">
+    <p class="hero-tags"><span>两千年敬拜诗歌</span><span>中西方发展脉络</span><span>百位音乐人</span></p>
+    <div class="search-wrap" id="searchWrap" hidden>
       <input id="search" type="search" placeholder="搜索音乐人 / 流派 / 地区…" autocomplete="off">
     </div>
   </div>
 </header>
 <main id="view"></main>
-<footer class="foot">资料整理自 j51.net 基督教音乐榜单 · 仅供学习与欣赏</footer>
+<footer class="foot">资料整理自 j51.net 基督教音乐榜单 · 仅供学习与欣赏<br>历史与发展脉络部分图片来自 Wikimedia Commons（公共领域 / CC0 / CC BY-SA），版权归原作者所有</footer>
 <script src="data.js"></script>
+<script src="history.js"></script>
+<script src="eastwest.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
