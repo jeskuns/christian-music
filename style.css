@@ -199,21 +199,109 @@ section{margin-top:40px}
   .ew-grid{grid-template-columns:1fr;gap:30px}
 }
 
-/* 手机端：顶部导航压成一行，标签横向滑动 */
+/* ===== 手机端整体重排：顶栏两行、字号收紧 ===== */
 @media(max-width:560px){
-  .cm-topnav{flex-wrap:nowrap;gap:10px;padding:8px 12px}
-  .cm-brand{flex:0 0 auto;font-size:13.5px;letter-spacing:0;white-space:nowrap}
-  .cm-tabs{
-    flex:1 1 auto;min-width:0;display:flex;gap:6px;
-    overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;
-    -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 16px),transparent);
-    mask-image:linear-gradient(to right,#000 calc(100% - 16px),transparent);
+  /* 顶栏：第一行品牌，第二行三个标签等分铺满，不再被裁切 */
+  .cm-topnav{
+    flex-direction:column;align-items:stretch;flex-wrap:nowrap;
+    gap:6px;padding:7px 12px 6px;
   }
-  .cm-tabs::-webkit-scrollbar{display:none}
-  .cm-tab{flex:0 0 auto;font-size:12.5px;padding:6px 11px;white-space:nowrap}
-  .hero{padding:30px 16px 20px}
-  .hero .sub{font-size:13.5px}
-  #view{padding:6px 14px 48px}
-  section{margin-top:30px}
-  .st{font-size:18px;margin-bottom:14px}
+  .cm-brand{font-size:12.5px;letter-spacing:.5px;line-height:1.4}
+  .cm-tabs{display:flex;gap:5px;width:100%}
+  .cm-tab{
+    flex:1 1 0;min-width:0;font-size:12px;padding:6px 4px;
+    text-align:center;white-space:nowrap;letter-spacing:0;
+  }
+
+  /* 首屏 */
+  .hero{padding:20px 13px 12px}
+  .hero h1{font-size:22px;letter-spacing:1px}
+  .hero .sub{font-size:12px;margin-top:6px}
+  .hero-tags{margin-top:9px;gap:6px}
+  .hero-tags span{font-size:10.5px;padding:2px 9px}
+
+  /* 通用正文容器 */
+  #view{padding:6px 13px 44px}
+  section{margin-top:26px}
+  .st{font-size:16px;margin-bottom:12px;padding-left:10px;border-left-width:3px}
+
+  /* 历史导览：标题与导语 */
+  .h-kicker{font-size:10.5px;letter-spacing:1.4px}
+  .h-h2{font-size:19px;margin:6px 0 8px;line-height:1.35}
+  .h-lead{font-size:12.5px;line-height:1.8}
+  .h-flow{margin-top:14px;gap:5px}
+  .h-flow-item{font-size:11px;padding:4px 10px}
+
+  /* 时间轴卡片 */
+  .h-timeline{margin-top:24px;padding-left:22px}
+  .h-timeline:before{left:6px;width:2px}
+  .h-num{left:-21px;width:20px;height:20px;font-size:10.5px;border-width:1.5px}
+  .h-era{margin-bottom:16px}
+  .h-card{padding:13px 13px 11px;border-radius:13px}
+  .h-period{font-size:10.5px;letter-spacing:.3px}
+  .h-title{font-size:16px;margin:4px 0 1px;line-height:1.35}
+  .h-era-name{font-size:10px;padding:1px 8px;margin-bottom:9px}
+  .h-imgs{grid-template-columns:1fr;gap:7px;margin-bottom:10px}
+  .h-imgs img{height:146px;border-radius:9px}
+  .h-body{font-size:12.8px;line-height:1.85;text-align:left}
+  .h-tags{margin-top:10px;gap:5px}
+  .h-tag{font-size:10px;padding:1px 8px}
+
+  /* 要点与结语框 */
+  .h-notes{margin-top:24px;padding:15px 14px;border-radius:13px}
+  .h-h3{font-size:15px;margin-bottom:10px;padding-left:10px;border-left-width:3px}
+  .h-notes ul{gap:7px}
+  .h-notes li{font-size:12.5px;line-height:1.75;padding-left:20px}
+
+  /* 中西方发展脉络 */
+  .ew-intro .h-h2{font-size:19px;margin:6px 0 8px}
+  .ew-intro .h-lead{font-size:12.5px;line-height:1.8}
+  .ew-grid{margin-top:20px;gap:22px}
+  .ew-col-head{margin-bottom:10px;padding-bottom:6px}
+  .ew-col-head h3{font-size:15.5px}
+  .ew-col-head span{font-size:10.5px}
+  .ew-list{gap:10px}
+  .ew-item{padding:11px 12px;border-radius:12px;gap:10px}
+  .ew-idx{width:24px;height:24px;font-size:11.5px}
+  .ew-head{gap:7px}
+  .ew-t{font-size:13.5px}
+  .ew-y{font-size:10.5px}
+  .ew-text{font-size:12.5px;line-height:1.8;text-align:left;margin-top:4px}
+  .ew-img img{height:132px;border-radius:8px}
+  .ew-meet{margin-top:24px;padding:16px 14px;border-radius:13px}
+  .ew-meet h3{font-size:15.5px;margin-bottom:8px}
+  .ew-meet p{font-size:12.5px;line-height:1.8;text-align:left}
+
+  /* Top 100 网格 */
+  .grid{grid-template-columns:repeat(3,1fr);gap:8px}
+  .card{padding:9px 4px 8px;border-radius:12px}
+  .ava,.ava img,.ava .ph{width:52px;height:52px}
+  .ava .ph{font-size:21px}
+  .rb{min-width:19px;height:19px;font-size:10px;border-radius:10px;right:-3px;bottom:-3px}
+  .nm{margin-top:7px;font-size:11.5px;line-height:1.25}
+  .gn{margin-top:2px;font-size:9.5px}
+
+  /* 歌手详情页 */
+  .d-head{gap:14px}
+  .d-ava,.d-ava img,.d-ava .ph{width:78px;height:78px}
+  .d-ava .ph{font-size:30px}
+  .d-title h1{font-size:19px}
+  .d-rank{font-size:11px;padding:2px 9px}
+  .d-genre{font-size:11.5px;margin-top:3px}
+  .meta{gap:8px;margin:18px 0}
+  .meta .m{padding:9px 11px}
+  .meta .m .k{font-size:10.5px}
+  .meta .m .v{font-size:13px}
+  .block{margin-top:22px}
+  .block h2{font-size:15px;margin-bottom:10px;padding-left:10px;border-left-width:3px}
+  .intro{padding:13px 14px;font-size:12.5px;line-height:1.8}
+  .albums{grid-template-columns:1fr 1fr;gap:7px}
+  .album{padding:9px 10px;font-size:12px}
+  .album-songs{padding:12px 13px}
+  .as-head{font-size:13px;margin-bottom:9px}
+  .song{padding:8px 11px;font-size:12.5px}
+  .src{margin-top:20px;font-size:11.5px}
+
+  .back{font-size:12.5px;margin:4px 0 14px}
+  .foot{padding:22px 14px 40px;font-size:11px;line-height:1.7}
 }
