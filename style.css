@@ -246,6 +246,113 @@ section { margin-top: 30px; }
 @media (max-width: 760px) {
   .ew-grid { grid-template-columns: 1fr; gap: 24px; }
 }
+
+/* ============================================================
+   手机端：字号 / 标签收紧，布局精致化
+   ============================================================ */
+@media (max-width: 819.98px) {
+  :root { --tabbar-h: 50px; }
+
+  /* 顶栏 */
+  .cm-topbar { padding: calc(env(safe-area-inset-top) + 7px) 14px 7px; }
+  .cm-brand { font-size: 15.5px; letter-spacing: .3px; }
+  .cm-brand-sub { font-size: 10px; margin-top: 1px; }
+
+  /* 首屏 */
+  .hero { padding: 18px 14px 10px; }
+  .hero h1 { font-size: 23px; letter-spacing: .3px; }
+  .hero .sub { font-size: 12px; margin-top: 4px; }
+  .hero-tags { margin-top: 9px; gap: 6px; }
+  .hero-tags span { font-size: 10px; padding: 2px 9px; border-radius: 16px; }
+  .search-wrap { margin-top: 12px; }
+  #search { padding: 10px 13px; font-size: 13px; border-radius: 12px; }
+
+  #view { padding: 4px 14px 22px; }
+  section { margin-top: 22px; }
+  .st { font-size: 11px; margin: 0 4px 9px; letter-spacing: .3px; }
+
+  /* Top 100 卡片 */
+  .grid { gap: 9px; }
+  .card { padding: 11px 6px 10px; border-radius: 13px; }
+  .ava, .ava img, .ava .ph { width: 58px; height: 58px; }
+  .ava .ph { font-size: 21px; }
+  .rb { font-size: 9.5px; min-width: 18px; height: 18px; border-radius: 9px; padding: 0 4px; right: -2px; bottom: -2px; }
+  .nm { margin-top: 7px; font-size: 11.5px; }
+  .gn { margin-top: 2px; font-size: 9.5px; }
+  .empty { padding: 22px; font-size: 12.5px; }
+
+  /* 详情页 */
+  .back { font-size: 12.5px; margin-bottom: 12px; }
+  .d-head { gap: 13px; }
+  .d-ava, .d-ava img, .d-ava .ph { width: 76px; height: 76px; }
+  .d-ava .ph { font-size: 30px; }
+  .d-title { gap: 7px; }
+  .d-title h1 { font-size: 19px; }
+  .d-rank { font-size: 11px; padding: 2px 9px; }
+  .d-genre { font-size: 12px; margin-top: 4px; }
+  .meta { gap: 8px; margin: 16px 0; }
+  .meta .m { padding: 9px 11px; border-radius: 11px; }
+  .meta .m .k { font-size: 10.5px; }
+  .meta .m .v { font-size: 13px; margin-top: 2px; }
+  .block { margin-top: 20px; }
+  .block h2 { font-size: 14.5px; margin-bottom: 9px; padding-left: 10px; border-left-width: 3px; }
+  .intro { padding: 12px 14px; font-size: 12.5px; border-radius: 12px; }
+  .albums { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 7px; }
+  .album { padding: 8px 11px; font-size: 12px; border-radius: 10px; }
+  .album-songs { margin-top: 11px; padding: 11px 13px; border-radius: 12px; }
+  .as-head { font-size: 13px; margin-bottom: 8px; padding-left: 10px; border-left-width: 3px; }
+  .songs { gap: 5px; }
+  .song { padding: 8px 11px; font-size: 12.5px; border-radius: 9px; }
+  .src { margin-top: 18px; font-size: 11.5px; }
+
+  /* 底部 Tab 栏 */
+  .cm-tab { font-size: 9.5px; padding: 7px 0 6px; gap: 2px; }
+  .cm-tab .ico { font-size: 19px; }
+
+  /* 页脚 */
+  .foot { font-size: 10.5px; padding: 18px 14px 8px; }
+
+  /* 历史导览 */
+  .h-kicker { font-size: 10px; letter-spacing: 1.2px; }
+  .h-h2 { font-size: 20px; margin: 6px 0 8px; }
+  .h-lead { font-size: 12.5px; line-height: 1.75; }
+  .h-flow { margin-top: 12px; gap: 5px; font-size: 10.5px; }
+  .h-flow-item { font-size: 10.5px; padding: 4px 11px; border-radius: 16px; }
+  .h-timeline { margin-top: 22px; padding-left: 24px; }
+  .h-timeline:before { left: 7px; width: 2px; }
+  .h-era { margin-bottom: 13px; }
+  .h-num { left: -22px; width: 20px; height: 20px; font-size: 10.5px; border-width: 1.6px; }
+  .h-card { padding: 13px 14px 11px; border-radius: 14px; }
+  .h-period { font-size: 10px; }
+  .h-title { font-size: 15.5px; margin: 3px 0 2px; }
+  .h-era-name { font-size: 9.5px; padding: 1px 7px; margin-bottom: 9px; }
+  .h-imgs { gap: 7px; margin-bottom: 10px; }
+  .h-imgs img { height: 150px; border-radius: 9px; }
+  .h-body { font-size: 12.5px; line-height: 1.8; }
+  .h-tags { margin-top: 9px; gap: 5px; }
+  .h-tag { font-size: 9.5px; padding: 1px 8px; border-radius: 12px; }
+  .h-notes { margin-top: 22px; padding: 15px 16px; border-radius: 14px; }
+  .h-h3 { font-size: 14.5px; margin-bottom: 9px; padding-left: 10px; border-left-width: 3px; }
+  .h-notes ul { gap: 7px; }
+  .h-notes li { padding-left: 19px; font-size: 12px; line-height: 1.7; }
+
+  /* 中西方脉络 */
+  .ew-grid { gap: 20px; margin-top: 20px; }
+  .ew-col-head { gap: 8px; margin-bottom: 10px; padding-bottom: 6px; }
+  .ew-col-head h3 { font-size: 15px; }
+  .ew-col-head span { font-size: 10.5px; }
+  .ew-list { gap: 9px; }
+  .ew-item { gap: 10px; padding: 11px 13px; border-radius: 13px; }
+  .ew-idx { width: 24px; height: 24px; font-size: 11px; }
+  .ew-head { gap: 7px; }
+  .ew-t { font-size: 13.5px; }
+  .ew-y { font-size: 10.5px; }
+  .ew-text { margin-top: 4px; font-size: 12px; line-height: 1.75; }
+  .ew-img img { height: 130px; border-radius: 8px; }
+  .ew-meet { margin-top: 22px; padding: 16px 17px; border-radius: 14px; }
+  .ew-meet h3 { font-size: 15.5px; margin-bottom: 7px; }
+  .ew-meet p { font-size: 12.5px; line-height: 1.8; }
+}
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
