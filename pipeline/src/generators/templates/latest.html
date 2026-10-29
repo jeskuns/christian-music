@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>最新信息</title>
+<style>
+  body{margin:0;background:#faf6ef;color:#3b322b;font-family:"Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6;}
+  .wrap{max-width:1080px;margin:0 auto;padding:24px 20px 40px;}
+  h1{font-family:"Noto Serif SC",Georgia,serif;color:#7e3a23;font-size:28px;margin:0 0 4px;}
+  .sub{color:#8a7d70;margin:0 0 18px;}
+  .latest-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-top:8px;}
+  .latest-card{background:#fff;border:1px solid #ece3d6;border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(90,60,35,.08);display:flex;flex-direction:column;}
+  .latest-cover img{width:100%;height:170px;object-fit:cover;background:#efe7da;display:block;}
+  .latest-body{padding:14px 16px 16px;}
+  .latest-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:12px;color:#8a7d70;margin-bottom:6px;}
+  .latest-tag{font-size:12px;font-weight:600;color:#fff;padding:2px 9px;border-radius:20px;background:#9c4a2e;}
+  .latest-tag.kind-book{background:#2e8b7f;}
+  .latest-tag.kind-lecture{background:#8a5fb0;}
+  .latest-tag.kind-album{background:#b04a2e;}
+  .latest-tag.kind-song{background:#c08a2e;}
+  .latest-card h3{margin:0 0 4px;font-size:16.5px;line-height:1.4;}
+  .latest-card h3 a{color:#3b322b;text-decoration:none;}
+  .latest-card h3 a:hover{color:#9c4a2e;}
+  .latest-orig{font-size:12px;color:#8a7d70;font-style:italic;margin-bottom:6px;}
+  .latest-text{font-size:13.5px;line-height:1.7;color:#5a5048;margin:0 0 10px;white-space:pre-wrap;word-break:break-word;}
+  .latest-more{font-size:13px;font-weight:600;color:#9c4a2e;}
+  .latest-more:hover{text-decoration:underline;}
+  .back{display:inline-block;margin-top:18px;color:#9c4a2e;font-weight:600;}
+  @media(max-width:560px){.latest-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>最新信息</h1>
+  <p class="sub">自动采集 · 持续更新（更新于 {{ updated_at }}）</p>
+  <div class="latest-grid">
+    {% for it in items %}
+    <article class="latest-card kind-{{ it.kind }}">
+      {% if it.image %}<a class="latest-cover" href="{{ it.url }}" target="_blank" rel="noopener"><img src="{{ it.image }}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none'"></a>{% endif %}
+      <div class="latest-body">
+        <div class="latest-meta">
+          <span class="latest-tag kind-{{ it.kind }}">{{ it.kind_label }}</span>
+          <span class="latest-src">{{ it.source }}</span>
+          <span class="latest-date">{{ it.published }}</span>
+        </div>
+        <h3><a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.title }}</a></h3>
+        {% if it.title_original %}<div class="latest-orig">{{ it.title_original }}</div>{% endif %}
+        <p class="latest-text">{{ (it.content or it.summary)[:200] }}</p>
+        <a class="latest-more" href="{{ it.url }}" target="_blank" rel="noopener">查看详情 →</a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <a class="back" href="index.html">← 返回首页</a>
+</div>
+</body>
+</html>

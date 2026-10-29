@@ -1,0 +1,63 @@
+# 林前基督教音乐 · 信息源（默认来源，持续监控华人基督教音乐新专辑 / 新歌）
+# category 取值即「类型」: album(专辑) / song(歌曲)
+# parser: news_search 用 Google News / GDELT 检索；GDELT 会抓取原页补全封面与简介
+#
+# 说明：
+#   - 以关键词在 Google News / GDELT 发现华人及全球基督教音乐的新动态。
+#   - provider: gdelt 会尝试抓取原页，补全封面图与简介；provider: google 仅给摘要+链接。
+#   - 可按需增删源、调整关键词，或后续接入具体艺人 / 厂牌的 RSS。
+sources:
+  - name: 華人基督教音樂新專輯
+    url: https://news.google.com/rss/search
+    category: album
+    parser: news_search
+    language: zh
+    country: CN
+    max_items: 12
+    extra:
+      provider: gdelt
+      query: "華人 基督教音樂 新專輯 敬拜詩歌"
+
+  - name: 基督教新歌發布
+    url: https://news.google.com/rss/search
+    category: song
+    parser: news_search
+    language: zh
+    country: CN
+    max_items: 12
+    extra:
+      provider: gdelt
+      query: "基督教 新歌 發布 敬拜"
+
+  - name: 讚美之泉新作
+    url: https://news.google.com/rss/search
+    category: album
+    parser: news_search
+    language: zh
+    country: CN
+    max_items: 8
+    extra:
+      provider: google
+      query: "讚美之泉 新專輯 OR 新歌"
+
+  - name: Christian worship new album
+    url: https://news.google.com/rss/search
+    category: album
+    parser: news_search
+    language: en
+    country: US
+    max_items: 10
+    extra:
+      provider: gdelt
+      query: "Christian worship music new album release"
+
+  - name: Gospel new song
+    url: https://news.google.com/rss/search
+    category: song
+    parser: news_search
+    language: en
+    country: US
+    max_items: 10
+    extra:
+      provider: gdelt
+      query: "gospel music new song release"
