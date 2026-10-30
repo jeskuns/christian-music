@@ -1,0 +1,64 @@
+{
+  "category": "album",
+  "label": "album",
+  "count": 2,
+  "updated_at": "2026-10-30T08:24:35.238090+08:00",
+  "articles": [
+    {
+      "title": "Hillsong Worship's Jad Gillies reflects on church's fall, God's grace as band releases new music",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd3JBQ0xiWlV4dU51M1ZiODljOEVCYWo5WFFiZy1td0VacWRoWmI5R2Y0WVlHU0lnT3Qzc2NWblhfamwtUFBZbGlXajJacjhvT0VSZ3FWYU5HOHNhTzdaVUNyeWlLeHdudEJMRE5WV25xRFlhNEhYVmNLSGh3YkVzZVpMOTRVdUpTSjAyYWdGdlpUaDBGLV9sME5Hbw?oc=5",
+      "category": "album",
+      "source": "Christian worship new album",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-23",
+      "summary": "Hillsong Worship's Jad Gillies reflects on church's fall, God's grace as band releases new music Christian Post",
+      "summary_zh": "Hillsong Worship的Jad Gillies反思教会的堕落，乐队发行新音乐时上帝的恩典基督邮报",
+      "title_zh": "Hillsong Worship的Jad Gillies反思教会的堕落，乐队发行新音乐时上帝的恩典",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Christian Post",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T00:24:04.317948",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian worship music new album release",
+        "publisher": "Christian Post"
+      }
+    },
+    {
+      "title": "Kim Walker-Smith Takes Worship Into A Surprising New World With Children’s Album ‘Known And Loved’",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOUxaMGtkajhZb2pRbzR1Rkh4Q1FqWnpsWGhSUUFIWElPSTBELVhwQWNsMVZLYWhRN0lZa2V1VE4taldidjNKUHZCTXEtdTZ0Rl9VaGJGaFhWNDBPQ1hZdUMteVpUU1VXclNUbkltT0UyWVVLZFMzQnA2Tk04d1RzSFFHTzhadlFhc20yRE92NXp4bUxVamFQQ0p1cldpckU2OFVTdGlZXzNOQ1RHUTA3aWItUGNPQnoyTlJlUk1NNjJhSnRCQTNDcXQzX2JjVEx3RUtfdDdLLWdjbnpzRVVfZk5vS1I2MkE?oc=5",
+      "category": "album",
+      "source": "Christian worship new album",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-04",
+      "summary": "Kim Walker-Smith Takes Worship Into A Surprising New World With Children’s Album ‘Known And Loved’ JubileeCast",
+      "summary_zh": "金·沃克-史密斯（ Kim Walker-Smith ）通过儿童专辑《知名和喜爱》JubileeCast将崇拜带入一个令人惊讶的新世界",
+      "title_zh": "金·沃克-史密斯（ Kim Walker-Smith ）用儿童专辑《Known and Loved》将崇拜带入一个令人惊讶的新世界",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "JubileeCast",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T00:24:04.318468",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian worship music new album release",
+        "publisher": "JubileeCast"
+      }
+    }
+  ]
+}
