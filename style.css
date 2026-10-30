@@ -358,7 +358,12 @@ section { margin-top: 30px; }
 }
 
 
-/* ---------- 顶部导航（桌面 / 移动通用） ---------- */
+/* ============================================================
+   PC / 手机彻底分离（Christian-Music）
+   ============================================================ */
+.container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+/* ---- 顶部导航（通用） ---- */
 .cm-nav {
   position: sticky; top: 0; z-index: 50;
   background: rgba(242, 242, 247, 0.9);
@@ -367,12 +372,12 @@ section { margin-top: 30px; }
   border-bottom: 0.5px solid var(--separator);
   padding-top: env(safe-area-inset-top);
 }
-.cm-nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 14px; padding: 9px 18px; position: relative; }
+.cm-nav-inner { max-width: 1080px; margin: 0 auto; display: flex; align-items: center; gap: 14px; padding: 10px 20px; position: relative; }
 .cm-brand { font-weight: 800; font-size: 17px; color: var(--accent); text-decoration: none; white-space: nowrap; }
 .cm-navlinks { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
 .cm-navlinks a {
   text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 600;
-  padding: 7px 12px; border-radius: 12px; transition: background .15s, color .15s;
+  padding: 8px 13px; border-radius: 12px; transition: background .15s, color .15s;
 }
 .cm-navlinks a:hover { background: var(--group); color: var(--ink); }
 .cm-navlinks a.active { color: var(--accent); background: rgba(91, 95, 214, .12); }
@@ -383,43 +388,56 @@ section { margin-top: 30px; }
   font-size: 22px; cursor: pointer; color: var(--ink); line-height: 1;
 }
 
-/* ---------- 最新信息（信息流） ---------- */
-.latest-section { padding: 26px 0 8px; max-width: 1100px; margin: 0 auto; }
-.latest-head { margin-bottom: 12px; }
-.latest-head h2 { font-family: "Noto Serif SC", Georgia, serif; color: var(--gold); font-size: 22px; margin: 0 0 4px; }
+/* ---- 最新信息（信息流） ---- */
+.latest-section { padding: 28px 0 8px; }
+.latest-head { margin-bottom: 14px; }
+.latest-head h2 { font-family: "Noto Serif SC", Georgia, serif; color: var(--gold); font-size: 24px; margin: 0 0 4px; }
 .latest-head p { color: var(--muted); margin: 0; font-size: 13px; }
 .latest-feed { display: flex; flex-direction: column; }
 .latest-row {
-  display: flex; align-items: baseline; gap: 12px; padding: 12px 6px;
+  display: flex; align-items: baseline; gap: 14px; padding: 14px 8px;
   border-bottom: 1px solid var(--separator); text-decoration: none; color: inherit;
+  transition: background .12s;
 }
 .latest-row:hover { background: var(--group); }
-.lf-date { font-size: 12px; color: var(--muted); flex: none; width: 78px; font-variant-numeric: tabular-nums; }
-.lf-tag { font-size: 11px; font-weight: 700; color: #fff; padding: 2px 8px; border-radius: 20px; flex: none; }
+.lf-date { font-size: 12px; color: var(--muted); flex: none; width: 80px; font-variant-numeric: tabular-nums; }
+.lf-tag { font-size: 11px; font-weight: 700; color: #fff; padding: 3px 9px; border-radius: 20px; flex: none; }
 .lf-tag.kind-book { background: #2e8b7f; }
 .lf-tag.kind-lecture { background: #8a5fb0; }
 .lf-tag.kind-album { background: #b04a2e; }
 .lf-tag.kind-song { background: #c08a2e; }
 .lf-main { flex: 1; min-width: 0; }
-.lf-title { font-size: 14.5px; font-weight: 600; color: var(--ink); line-height: 1.45; }
+.lf-title { font-size: 15px; font-weight: 600; color: var(--ink); line-height: 1.5; }
 .latest-row:hover .lf-title { color: var(--accent); }
-.lf-sub { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.lf-src { font-size: 11.5px; color: var(--muted); flex: none; }
-.latest-more-link { text-align: center; margin-top: 16px; }
+.lf-sub { display: block; font-size: 12.5px; color: var(--muted); margin-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lf-src { font-size: 12px; color: var(--muted); flex: none; }
+.latest-more-link { text-align: center; margin-top: 18px; }
 .latest-more-link a { color: var(--accent); font-weight: 600; }
 .latest-empty { color: var(--muted); text-align: center; padding: 20px; }
 
-@media (max-width: 760px) {
+/* ---- PC（≥900px）：顶部导航常驻，隐藏底部标签栏，内容居中 ---- */
+@media (min-width: 900px) {
+  .cm-tabbar { display: none !important; }
+  body { padding-bottom: 0; }
+  .hero { padding: 44px 0 16px; }
+  .hero h1 { font-size: 36px; }
+  .hero .sub { font-size: 16px; }
+  .latest-head h2 { font-size: 28px; }
+}
+
+/* ---- 手机（<900px）：顶部汉堡 + 底部标签栏 ---- */
+@media (max-width: 899px) {
   .cm-menu-btn { display: block; }
   .cm-navlinks {
     display: none; position: absolute; top: 100%; left: 0; right: 0;
     flex-direction: column; gap: 0; background: rgba(242, 242, 247, 0.98);
     backdrop-filter: blur(20px); border-bottom: 0.5px solid var(--separator);
-    padding: 6px 10px 10px;
+    padding: 6px 12px 12px;
   }
   .cm-navlinks.open { display: flex; }
-  .cm-navlinks a { padding: 11px 12px; border-radius: 10px; }
-  .latest-row { flex-wrap: wrap; gap: 5px 10px; }
+  .cm-navlinks a { padding: 12px 12px; border-radius: 10px; font-size: 15px; }
+  .latest-row { flex-wrap: wrap; gap: 5px 10px; padding: 12px 2px; }
   .lf-date { width: auto; }
   .lf-src { width: 100%; order: 5; }
+  .hero h1 { font-size: 26px; }
 }
