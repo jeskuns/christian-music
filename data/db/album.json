@@ -2,7 +2,7 @@
   "category": "album",
   "label": "album",
   "count": 4,
-  "updated_at": "2026-10-30T10:03:31.108377+08:00",
+  "updated_at": "2026-10-30T11:43:14.764278+08:00",
   "articles": [
     {
       "title": "Hillsong Worship's Jad Gillies reflects on church's fall, God's grace as band releases new music",
@@ -81,7 +81,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:03:17.301190",
+      "fetched_at": "2026-10-30T03:42:59.479317",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
@@ -109,7 +109,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T02:03:17.300521",
+      "fetched_at": "2026-10-30T03:42:59.478993",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
