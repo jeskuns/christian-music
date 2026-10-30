@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-10-30T08:52:18.328731+08:00",
-  "total": 10,
-  "featured_count": 10,
+  "updated_at": "2026-10-30T10:03:31.106853+08:00",
+  "total": 12,
+  "featured_count": 12,
   "categories": {
-    "song": 7,
-    "album": 3
+    "song": 8,
+    "album": 4
   },
   "regions": {},
   "sources": {
-    "Gospel new song": 7,
-    "Christian worship new album": 3
+    "Gospel new song": 8,
+    "Christian worship new album": 4
   },
   "articles": [
     {
@@ -33,7 +33,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.513644",
+      "fetched_at": "2026-10-30T02:03:17.314224",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -89,7 +89,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.513846",
+      "fetched_at": "2026-10-30T02:03:17.314448",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -145,7 +145,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.514021",
+      "fetched_at": "2026-10-30T02:03:17.314621",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -173,7 +173,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.514241",
+      "fetched_at": "2026-10-30T02:03:17.314778",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -201,7 +201,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.514412",
+      "fetched_at": "2026-10-30T02:03:17.314937",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -229,7 +229,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.514580",
+      "fetched_at": "2026-10-30T02:03:17.315099",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -237,10 +237,66 @@
       }
     },
     {
-      "title": "The Museum of Christian & Gospel Music Launches New Website",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjRHUnJGWFd4R2NDZ0tXaFlpWDcwVzdScWV3Zy1ITHE4WHM2MVpjaE1TU3BVeFlZVk12WFFuaHlBaHJZRFF0am5FdXVDakI2UkE1Z2s4VlMyQ3FWSTM3blczZkVPdXJTTmNwNjdKQUF5cEItamVtX1QzNVJmR2Zfb1ZfejZyTXFFU3JZNnNSRQ?oc=5",
+      "title": "Wray plays praise-and-worship music on 11th release",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0FybzRoeU0tZTRZbWJQRkV1T3JtTUpVV3hxWk93MlZkOE9lbHBvbUc0ZnoxcXVNYk1wUTMyWDJPSUw4bzFwUV9MR3k1bWJRVWUtZDJKQUJrWmREMUN5Vkp6cU01bTBGOHRIaGw3UFAxUFBNZF9ZSXVTaEI0ZndpZ0U3TFNWT215MWFCbzZNMkpZbFVVMjNkXzR3?oc=5",
       "category": "album",
       "source": "Christian worship new album",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-13",
+      "summary": "Wray plays praise-and-worship music on 11th release The Vindicator",
+      "summary_zh": "Wray在第11张专辑《The Vindicator》中演奏赞美和崇拜音乐",
+      "title_zh": "Wray在11日发行上演奏赞美和崇拜音乐",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "The Vindicator",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T02:03:17.301190",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian worship music new album release",
+        "publisher": "The Vindicator"
+      }
+    },
+    {
+      "title": "The 36-Track Indie Rock Worship Album That Defies the Algorithm",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN3I4T3prX3p3dTRhenpoSFEzeWlDZzFId2ZnOEt3ZXBnNDFadXZDa0pIVkRkVUhTU3E5R011N21BYWR6N29kbWVScU1MelN0LTctR2NPclo5ZHN6czREZDZkOFdBLTczUDFhNFU2aS1LZ0ZzVEhGcElUbFdLZEhfWThzclZCajNKZmI4UFlhLVQyU2tBLUM2OW1oVUV4dw?oc=5",
+      "category": "album",
+      "source": "Christian worship new album",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-07",
+      "summary": "The 36-Track Indie Rock Worship Album That Defies the Algorithm CCM Magazine",
+      "summary_zh": "无视算法CCM杂志的36首独立摇滚崇拜专辑",
+      "title_zh": "挑战算法的36首独立摇滚崇拜专辑",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "CCM Magazine",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T02:03:17.300521",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian worship music new album release",
+        "publisher": "CCM Magazine"
+      }
+    },
+    {
+      "title": "The Museum of Christian & Gospel Music Launches New Website",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjRHUnJGWFd4R2NDZ0tXaFlpWDcwVzdScWV3Zy1ITHE4WHM2MVpjaE1TU3BVeFlZVk12WFFuaHlBaHJZRFF0am5FdXVDakI2UkE1Z2s4VlMyQ3FWSTM3blczZkVPdXJTTmNwNjdKQUF5cEItamVtX1QzNVJmR2Zfb1ZfejZyTXFFU3JZNnNSRQ?oc=5",
+      "category": "song",
+      "source": "Gospel new song",
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-08-05",
       "summary": "The Museum of Christian & Gospel Music Launches New Website Gospel Music Association",
@@ -257,10 +313,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.309826",
+      "fetched_at": "2026-10-30T02:03:17.315255",
       "extra": {
         "provider": "google_news",
-        "query": "Christian worship music new album release",
+        "query": "gospel music new song release",
         "publisher": "Gospel Music Association"
       }
     },
@@ -285,7 +341,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.515509",
+      "fetched_at": "2026-10-30T02:03:17.315779",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -315,7 +371,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.513644",
+      "fetched_at": "2026-10-30T02:03:17.314224",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -343,7 +399,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.513846",
+      "fetched_at": "2026-10-30T02:03:17.314448",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -371,7 +427,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.514021",
+      "fetched_at": "2026-10-30T02:03:17.314621",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -399,7 +455,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.514241",
+      "fetched_at": "2026-10-30T02:03:17.314778",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -427,7 +483,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.514412",
+      "fetched_at": "2026-10-30T02:03:17.314937",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -455,11 +511,39 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.514580",
+      "fetched_at": "2026-10-30T02:03:17.315099",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
         "publisher": "Billboard"
+      }
+    },
+    {
+      "title": "The Museum of Christian & Gospel Music Launches New Website",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjRHUnJGWFd4R2NDZ0tXaFlpWDcwVzdScWV3Zy1ITHE4WHM2MVpjaE1TU3BVeFlZVk12WFFuaHlBaHJZRFF0am5FdXVDakI2UkE1Z2s4VlMyQ3FWSTM3blczZkVPdXJTTmNwNjdKQUF5cEItamVtX1QzNVJmR2Zfb1ZfejZyTXFFU3JZNnNSRQ?oc=5",
+      "category": "song",
+      "source": "Gospel new song",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-05",
+      "summary": "The Museum of Christian & Gospel Music Launches New Website Gospel Music Association",
+      "summary_zh": "基督教和福音音乐博物馆推出新网站福音音乐协会",
+      "title_zh": "基督教和福音音乐博物馆推出新网站",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Gospel Music Association",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T02:03:17.315255",
+      "extra": {
+        "provider": "google_news",
+        "query": "gospel music new song release",
+        "publisher": "Gospel Music Association"
       }
     },
     {
@@ -483,7 +567,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.515509",
+      "fetched_at": "2026-10-30T02:03:17.315779",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -547,19 +631,19 @@
       }
     },
     {
-      "title": "The Museum of Christian & Gospel Music Launches New Website",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjRHUnJGWFd4R2NDZ0tXaFlpWDcwVzdScWV3Zy1ITHE4WHM2MVpjaE1TU3BVeFlZVk12WFFuaHlBaHJZRFF0am5FdXVDakI2UkE1Z2s4VlMyQ3FWSTM3blczZkVPdXJTTmNwNjdKQUF5cEItamVtX1QzNVJmR2Zfb1ZfejZyTXFFU3JZNnNSRQ?oc=5",
+      "title": "Wray plays praise-and-worship music on 11th release",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS0FybzRoeU0tZTRZbWJQRkV1T3JtTUpVV3hxWk93MlZkOE9lbHBvbUc0ZnoxcXVNYk1wUTMyWDJPSUw4bzFwUV9MR3k1bWJRVWUtZDJKQUJrWmREMUN5Vkp6cU01bTBGOHRIaGw3UFAxUFBNZF9ZSXVTaEI0ZndpZ0U3TFNWT215MWFCbzZNMkpZbFVVMjNkXzR3?oc=5",
       "category": "album",
       "source": "Christian worship new album",
       "source_url": "https://news.google.com/rss/search",
-      "published": "2026-08-05",
-      "summary": "The Museum of Christian & Gospel Music Launches New Website Gospel Music Association",
-      "summary_zh": "基督教和福音音乐博物馆推出新网站福音音乐协会",
-      "title_zh": "基督教和福音音乐博物馆推出新网站",
+      "published": "2026-08-13",
+      "summary": "Wray plays praise-and-worship music on 11th release The Vindicator",
+      "summary_zh": "Wray在第11张专辑《The Vindicator》中演奏赞美和崇拜音乐",
+      "title_zh": "Wray在11日发行上演奏赞美和崇拜音乐",
       "content": "",
       "content_zh": "",
       "image": "",
-      "author": "Gospel Music Association",
+      "author": "The Vindicator",
       "tags": [],
       "language": "en",
       "country": "US",
@@ -567,11 +651,39 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T00:52:14.309826",
+      "fetched_at": "2026-10-30T02:03:17.301190",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
-        "publisher": "Gospel Music Association"
+        "publisher": "The Vindicator"
+      }
+    },
+    {
+      "title": "The 36-Track Indie Rock Worship Album That Defies the Algorithm",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQN3I4T3prX3p3dTRhenpoSFEzeWlDZzFId2ZnOEt3ZXBnNDFadXZDa0pIVkRkVUhTU3E5R011N21BYWR6N29kbWVScU1MelN0LTctR2NPclo5ZHN6czREZDZkOFdBLTczUDFhNFU2aS1LZ0ZzVEhGcElUbFdLZEhfWThzclZCajNKZmI4UFlhLVQyU2tBLUM2OW1oVUV4dw?oc=5",
+      "category": "album",
+      "source": "Christian worship new album",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-07",
+      "summary": "The 36-Track Indie Rock Worship Album That Defies the Algorithm CCM Magazine",
+      "summary_zh": "无视算法CCM杂志的36首独立摇滚崇拜专辑",
+      "title_zh": "挑战算法的36首独立摇滚崇拜专辑",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "CCM Magazine",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T02:03:17.300521",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian worship music new album release",
+        "publisher": "CCM Magazine"
       }
     }
   ]
