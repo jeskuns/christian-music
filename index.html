@@ -7,9 +7,17 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="cm-topbar">
-  <div class="cm-brand">♪ 林前基督教音乐</div>
-  <div class="cm-brand-sub">敬拜诗歌两千年 · 中西方脉络 · Top 100</div>
+<header class="cm-nav">
+  <div class="cm-nav-inner">
+    <a class="cm-brand" href="index.html">♪ 林前基督教音乐</a>
+    <button class="cm-menu-btn" id="cmMenuBtn" aria-label="菜单">☰</button>
+    <nav class="cm-navlinks" id="cmNavLinks">
+      <a href="index.html#home" data-tab="home" class="active">两千年</a>
+      <a href="index.html#eastwest" data-tab="eastwest">中西方脉络</a>
+      <a href="index.html#ranking" data-tab="ranking">Top 100 音乐人</a>
+      <a href="all-music.html">全部音乐</a>
+    </nav>
+  </div>
 </header>
 
 <header class="hero">
@@ -30,7 +38,7 @@
     <h2>最新信息</h2>
     <p>自动采集华人基督教音乐新专辑、新歌与动态 · 每日更新</p>
   </div>
-  <div id="latest-feed" class="latest-grid"></div>
+  <div id="latest-feed" class="latest-feed"></div>
   <p class="latest-more-link"><a href="latest.html">查看全部最新信息 →</a></p>
 </section>
 
@@ -47,5 +55,11 @@
 <script src="eastwest.js"></script>
 <script src="app.js"></script>
 <script src="latest.js"></script>
+<script>
+  (function () {
+    var b = document.getElementById('cmMenuBtn'), n = document.getElementById('cmNavLinks');
+    if (b && n) b.addEventListener('click', function () { n.classList.toggle('open'); });
+  })();
+</script>
 </body>
 </html>

@@ -55,6 +55,7 @@
   function setTab(tab) {
     currentTab = tab;
     document.querySelectorAll('.cm-tab').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+    document.querySelectorAll('.cm-navlinks a[data-tab]').forEach(a => a.classList.toggle('active', a.dataset.tab === tab));
     if (searchWrap) searchWrap.hidden = (tab !== 'ranking');
     renderTab();
   }
@@ -157,6 +158,15 @@
     btn.addEventListener('click', () => {
       location.hash = '';
       setTab(btn.dataset.tab);
+    });
+  });
+  document.querySelectorAll('.cm-navlinks a[data-tab]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      const nav = document.getElementById('cmNavLinks');
+      if (nav) nav.classList.remove('open');
+      location.hash = '';
+      setTab(a.dataset.tab);
     });
   });
 

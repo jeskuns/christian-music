@@ -60,22 +60,27 @@ class LatestGenerator:
             })
 
         items.sort(key=lambda x: x["published"], reverse=True)
-        items = items[:limit]
+        updated_at = db.get("updated_at") or now_hk()
 
-        out = {
-            "updated_at": db.get("updated_at") or now_hk(),
-            "total": len(items),
-            "items": items,
-        }
+        # 最新信息（首页信息流，取最近 limit 条）
+        latest_items = items[:limit]
+        out = {"updated_at": updated_at, "total": len(latest_items), "items": latest_items}
         with open(os.path.join(self.out_dir, "latest.json"), "w", encoding="utf-8") as f:
             json.dump(out, f, ensure_ascii=False, indent=1)
-
         html = self.env.get_template("latest.html").render(
-            items=items,
-            updated_at=out["updated_at"],
-            kind_labels=KIND_LABELS,
+            items=latest_items, updated_at=updated_at, kind_labels=KIND_LABELS,
         )
         with open(os.path.join(self.out_dir, "latest.html"), "w", encoding="utf-8") as f:
             f.write(html)
+        logger.info(f"latest 生成完成：{len(latest_items)} 条 -> latest.json / latest.html")
 
-        logger.info(f"latest 生成完成：{len(items)} 条 -> latest.json / latest.html")
+        # 全部音乐（完整累积目录，按时间倒序，供「全部音乐」页使用）
+        all_out = {"updated_at": updated_at, "total": len(items), "items": items}
+        with open(os.path.join(self.out_dir, "all-music.json"), "w", encoding="utf-8") as f:
+            json.dump(all_out, f, ensure_ascii=False, indent=1)
+        all_html = self.env.get_template("all_music.html").render(
+            items=items, updated_at=updated_at, kind_labels=KIND_LABELS,
+        )
+        with open(os.path.join(self.out_dir, "all-music.html"), "w", encoding="utf-8") as f:
+            f.write(all_html)
+        logger.info(f"all-music 生成完成：{len(items)} 条 -> all-music.json / all-music.html")

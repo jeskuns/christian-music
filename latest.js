@@ -1,4 +1,4 @@
-/* 林前基督教音乐 / 家庭教育 · 首页「最新信息」块：拉取 latest.json 渲染 */
+/* 林前基督教音乐 / 家庭教育 · 首页「最新信息」信息流：拉取 latest.json 渲染 */
 (function () {
   var KIND_LABEL = { book: "新书", lecture: "讲座", album: "专辑", song: "歌曲" };
   function esc(s) {
@@ -6,27 +6,19 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
     });
   }
-  function card(it) {
-    var img = it.image
-      ? '<a class="latest-cover" href="' + it.url + '" target="_blank" rel="noopener"><img src="' +
-        esc(it.image) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display=\'none\'"></a>'
-      : "";
+  function row(it) {
     var tag = it.kind
-      ? '<span class="latest-tag kind-' + it.kind + '">' + (KIND_LABEL[it.kind] || it.kind) + "</span>"
+      ? '<span class="lf-tag kind-' + it.kind + '">' + (KIND_LABEL[it.kind] || it.kind) + "</span>"
       : "";
-    var text = it.content || it.summary || "";
-    if (text.length > 200) text = text.slice(0, 200) + "…";
+    var sub = it.title_original ? esc(it.title_original) : (it.summary || "").slice(0, 70);
     return (
-      '<article class="latest-card kind-' + it.kind + '">' + img +
-      '<div class="latest-body">' +
-      '<div class="latest-meta">' + tag +
-      '<span class="latest-src">' + esc(it.source) + "</span>" +
-      '<span class="latest-date">' + esc(it.published) + "</span></div>" +
-      '<h3><a href="' + it.url + '" target="_blank" rel="noopener">' + esc(it.title) + "</a></h3>" +
-      (it.title_original ? '<div class="latest-orig">' + esc(it.title_original) + "</div>" : "") +
-      (text ? '<p class="latest-text">' + esc(text) + "</p>" : "") +
-      '<a class="latest-more" href="' + it.url + '" target="_blank" rel="noopener">查看详情 →</a>' +
-      "</div></article>"
+      '<a class="latest-row" href="' + esc(it.url) + '" target="_blank" rel="noopener">' +
+      '<span class="lf-date">' + esc(it.published) + "</span>" +
+      tag +
+      '<span class="lf-main"><span class="lf-title">' + esc(it.title) + "</span>" +
+      (sub ? '<span class="lf-sub">' + sub + "</span>" : "") +
+      "</span>" +
+      '<span class="lf-src">' + esc(it.source) + "</span></a>"
     );
   }
   function render(items) {
@@ -36,7 +28,7 @@
       el.innerHTML = '<p class="latest-empty">暂无新信息，每日自动采集更新。</p>';
       return;
     }
-    el.innerHTML = items.slice(0, 8).map(card).join("");
+    el.innerHTML = items.slice(0, 12).map(row).join("");
   }
   fetch("latest.json")
     .then(function (r) { return r.json(); })

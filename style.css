@@ -358,31 +358,68 @@ section { margin-top: 30px; }
 }
 
 
-/* ---------- 最新信息（自动采集） ---------- */
-.latest-section { padding: 26px 0 8px; }
+/* ---------- 顶部导航（桌面 / 移动通用） ---------- */
+.cm-nav {
+  position: sticky; top: 0; z-index: 50;
+  background: rgba(242, 242, 247, 0.9);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 0.5px solid var(--separator);
+  padding-top: env(safe-area-inset-top);
+}
+.cm-nav-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; gap: 14px; padding: 9px 18px; position: relative; }
+.cm-brand { font-weight: 800; font-size: 17px; color: var(--accent); text-decoration: none; white-space: nowrap; }
+.cm-navlinks { display: flex; gap: 4px; margin-left: auto; flex-wrap: wrap; }
+.cm-navlinks a {
+  text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 600;
+  padding: 7px 12px; border-radius: 12px; transition: background .15s, color .15s;
+}
+.cm-navlinks a:hover { background: var(--group); color: var(--ink); }
+.cm-navlinks a.active { color: var(--accent); background: rgba(91, 95, 214, .12); }
+.cm-navlinks a[data-tab="ranking"] { color: var(--gold); }
+.cm-navlinks a[data-tab="ranking"].active { background: rgba(200, 147, 47, .16); }
+.cm-menu-btn {
+  display: none; margin-left: auto; border: none; background: none;
+  font-size: 22px; cursor: pointer; color: var(--ink); line-height: 1;
+}
+
+/* ---------- 最新信息（信息流） ---------- */
+.latest-section { padding: 26px 0 8px; max-width: 1100px; margin: 0 auto; }
 .latest-head { margin-bottom: 12px; }
-.latest-head h2 { font-family: "Noto Serif SC", Georgia, serif; color: #7e3a23; font-size: 24px; margin: 0 0 4px; }
-.latest-head p { color: #8a7d70; margin: 0; font-size: 14px; }
-.latest-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; margin-top: 6px; }
-.latest-card { background: #fff; border: 1px solid #ece3d6; border-radius: 14px; overflow: hidden; box-shadow: 0 2px 12px rgba(90,60,35,.08); display: flex; flex-direction: column; transition: transform .15s, box-shadow .15s; }
-.latest-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(90,60,35,.12); }
-.latest-cover { display: block; }
-.latest-cover img { width: 100%; height: 170px; object-fit: cover; background: #efe7da; display: block; }
-.latest-body { padding: 14px 16px 16px; }
-.latest-meta { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 12px; color: #8a7d70; margin-bottom: 6px; }
-.latest-tag { font-size: 12px; font-weight: 600; color: #fff; padding: 2px 9px; border-radius: 20px; background: #9c4a2e; }
-.latest-tag.kind-book { background: #2e8b7f; }
-.latest-tag.kind-lecture { background: #8a5fb0; }
-.latest-tag.kind-album { background: #b04a2e; }
-.latest-tag.kind-song { background: #c08a2e; }
-.latest-card h3 { margin: 0 0 4px; font-size: 16.5px; line-height: 1.4; }
-.latest-card h3 a { color: #3b322b; text-decoration: none; }
-.latest-card h3 a:hover { color: #9c4a2e; }
-.latest-orig { font-size: 12px; color: #8a7d70; font-style: italic; margin-bottom: 6px; }
-.latest-text { font-size: 13.5px; line-height: 1.7; color: #5a5048; margin: 0 0 10px; white-space: pre-wrap; word-break: break-word; }
-.latest-more { font-size: 13px; font-weight: 600; color: #9c4a2e; }
-.latest-more:hover { text-decoration: underline; }
+.latest-head h2 { font-family: "Noto Serif SC", Georgia, serif; color: var(--gold); font-size: 22px; margin: 0 0 4px; }
+.latest-head p { color: var(--muted); margin: 0; font-size: 13px; }
+.latest-feed { display: flex; flex-direction: column; }
+.latest-row {
+  display: flex; align-items: baseline; gap: 12px; padding: 12px 6px;
+  border-bottom: 1px solid var(--separator); text-decoration: none; color: inherit;
+}
+.latest-row:hover { background: var(--group); }
+.lf-date { font-size: 12px; color: var(--muted); flex: none; width: 78px; font-variant-numeric: tabular-nums; }
+.lf-tag { font-size: 11px; font-weight: 700; color: #fff; padding: 2px 8px; border-radius: 20px; flex: none; }
+.lf-tag.kind-book { background: #2e8b7f; }
+.lf-tag.kind-lecture { background: #8a5fb0; }
+.lf-tag.kind-album { background: #b04a2e; }
+.lf-tag.kind-song { background: #c08a2e; }
+.lf-main { flex: 1; min-width: 0; }
+.lf-title { font-size: 14.5px; font-weight: 600; color: var(--ink); line-height: 1.45; }
+.latest-row:hover .lf-title { color: var(--accent); }
+.lf-sub { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lf-src { font-size: 11.5px; color: var(--muted); flex: none; }
 .latest-more-link { text-align: center; margin-top: 16px; }
-.latest-more-link a { color: #9c4a2e; font-weight: 600; }
-.latest-empty { color: #8a7d70; text-align: center; padding: 20px; }
-@media (max-width: 560px) { .latest-grid { grid-template-columns: 1fr; } }
+.latest-more-link a { color: var(--accent); font-weight: 600; }
+.latest-empty { color: var(--muted); text-align: center; padding: 20px; }
+
+@media (max-width: 760px) {
+  .cm-menu-btn { display: block; }
+  .cm-navlinks {
+    display: none; position: absolute; top: 100%; left: 0; right: 0;
+    flex-direction: column; gap: 0; background: rgba(242, 242, 247, 0.98);
+    backdrop-filter: blur(20px); border-bottom: 0.5px solid var(--separator);
+    padding: 6px 10px 10px;
+  }
+  .cm-navlinks.open { display: flex; }
+  .cm-navlinks a { padding: 11px 12px; border-radius: 10px; }
+  .latest-row { flex-wrap: wrap; gap: 5px 10px; }
+  .lf-date { width: auto; }
+  .lf-src { width: 100%; order: 5; }
+}
