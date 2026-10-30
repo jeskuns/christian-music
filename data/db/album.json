@@ -1,8 +1,8 @@
 {
   "category": "album",
   "label": "album",
-  "count": 4,
-  "updated_at": "2026-10-30T12:28:57.620951+08:00",
+  "count": 5,
+  "updated_at": "2026-10-30T15:07:16.546248+08:00",
   "articles": [
     {
       "title": "Hillsong Worship's Jad Gillies reflects on church's fall, God's grace as band releases new music",
@@ -25,7 +25,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.803695",
+      "fetched_at": "2026-10-30T07:07:12.469393",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
@@ -53,7 +53,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.804384",
+      "fetched_at": "2026-10-30T07:07:12.470114",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
@@ -114,6 +114,34 @@
         "provider": "google_news",
         "query": "Christian worship music new album release",
         "publisher": "CCM Magazine"
+      }
+    },
+    {
+      "title": "The Museum of Christian & Gospel Music Launches New Website",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjRHUnJGWFd4R2NDZ0tXaFlpWDcwVzdScWV3Zy1ITHE4WHM2MVpjaE1TU3BVeFlZVk12WFFuaHlBaHJZRFF0am5FdXVDakI2UkE1Z2s4VlMyQ3FWSTM3blczZkVPdXJTTmNwNjdKQUF5cEItamVtX1QzNVJmR2Zfb1ZfejZyTXFFU3JZNnNSRQ?oc=5",
+      "category": "album",
+      "source": "Christian worship new album",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-05",
+      "summary": "The Museum of Christian & Gospel Music Launches New Website Gospel Music Association",
+      "summary_zh": "基督教和福音音乐博物馆推出新网站福音音乐协会",
+      "title_zh": "基督教和福音音乐博物馆推出新网站",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Gospel Music Association",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T07:07:12.469202",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian worship music new album release",
+        "publisher": "Gospel Music Association"
       }
     }
   ]

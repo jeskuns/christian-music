@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-10-30T12:28:57.618972+08:00",
+  "updated_at": "2026-10-30T15:07:16.544290+08:00",
   "total": 19,
   "featured_count": 19,
   "categories": {
-    "song": 15,
-    "album": 4
+    "song": 14,
+    "album": 5
   },
   "regions": {},
   "sources": {
-    "Gospel new song": 15,
-    "Christian worship new album": 4
+    "Gospel new song": 14,
+    "Christian worship new album": 5
   },
   "articles": [
     {
@@ -33,7 +33,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.716717",
+      "fetched_at": "2026-10-30T07:07:12.530289",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -61,7 +61,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.803695",
+      "fetched_at": "2026-10-30T07:07:12.469393",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
@@ -89,7 +89,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.581814",
+      "fetched_at": "2026-10-30T07:07:12.530492",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -117,7 +117,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582164",
+      "fetched_at": "2026-10-30T07:07:12.531196",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -145,7 +145,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582003",
+      "fetched_at": "2026-10-30T07:07:12.530861",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -173,7 +173,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.716914",
+      "fetched_at": "2026-10-30T07:07:12.530669",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -201,7 +201,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582085",
+      "fetched_at": "2026-10-30T07:07:12.531036",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -229,7 +229,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.804384",
+      "fetched_at": "2026-10-30T07:07:12.470114",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
@@ -257,7 +257,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582242",
+      "fetched_at": "2026-10-30T07:07:12.531356",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -285,7 +285,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582391",
+      "fetched_at": "2026-10-30T07:07:12.531660",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -313,7 +313,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582465",
+      "fetched_at": "2026-10-30T07:07:12.531809",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -341,7 +341,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.717082",
+      "fetched_at": "2026-10-30T07:07:12.531511",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -491,8 +491,8 @@
     {
       "title": "The Museum of Christian & Gospel Music Launches New Website",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjRHUnJGWFd4R2NDZ0tXaFlpWDcwVzdScWV3Zy1ITHE4WHM2MVpjaE1TU3BVeFlZVk12WFFuaHlBaHJZRFF0am5FdXVDakI2UkE1Z2s4VlMyQ3FWSTM3blczZkVPdXJTTmNwNjdKQUF5cEItamVtX1QzNVJmR2Zfb1ZfejZyTXFFU3JZNnNSRQ?oc=5",
-      "category": "song",
-      "source": "Gospel new song",
+      "category": "album",
+      "source": "Christian worship new album",
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-08-05",
       "summary": "The Museum of Christian & Gospel Music Launches New Website Gospel Music Association",
@@ -509,10 +509,10 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.718062",
+      "fetched_at": "2026-10-30T07:07:12.469202",
       "extra": {
         "provider": "google_news",
-        "query": "gospel music new song release",
+        "query": "Christian worship music new album release",
         "publisher": "Gospel Music Association"
       }
     },
@@ -567,7 +567,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.716717",
+      "fetched_at": "2026-10-30T07:07:12.530289",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -595,7 +595,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.581814",
+      "fetched_at": "2026-10-30T07:07:12.530492",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -623,7 +623,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582164",
+      "fetched_at": "2026-10-30T07:07:12.531196",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -651,7 +651,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582003",
+      "fetched_at": "2026-10-30T07:07:12.530861",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -679,7 +679,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.716914",
+      "fetched_at": "2026-10-30T07:07:12.530669",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -707,7 +707,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582085",
+      "fetched_at": "2026-10-30T07:07:12.531036",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -735,7 +735,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582242",
+      "fetched_at": "2026-10-30T07:07:12.531356",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -763,7 +763,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582391",
+      "fetched_at": "2026-10-30T07:07:12.531660",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -791,7 +791,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:43:00.582465",
+      "fetched_at": "2026-10-30T07:07:12.531809",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -819,7 +819,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.717082",
+      "fetched_at": "2026-10-30T07:07:12.531511",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -911,34 +911,6 @@
       }
     },
     {
-      "title": "The Museum of Christian & Gospel Music Launches New Website",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjRHUnJGWFd4R2NDZ0tXaFlpWDcwVzdScWV3Zy1ITHE4WHM2MVpjaE1TU3BVeFlZVk12WFFuaHlBaHJZRFF0am5FdXVDakI2UkE1Z2s4VlMyQ3FWSTM3blczZkVPdXJTTmNwNjdKQUF5cEItamVtX1QzNVJmR2Zfb1ZfejZyTXFFU3JZNnNSRQ?oc=5",
-      "category": "song",
-      "source": "Gospel new song",
-      "source_url": "https://news.google.com/rss/search",
-      "published": "2026-08-05",
-      "summary": "The Museum of Christian & Gospel Music Launches New Website Gospel Music Association",
-      "summary_zh": "基督教和福音音乐博物馆推出新网站福音音乐协会",
-      "title_zh": "基督教和福音音乐博物馆推出新网站",
-      "content": "",
-      "content_zh": "",
-      "image": "",
-      "author": "Gospel Music Association",
-      "tags": [],
-      "language": "en",
-      "country": "US",
-      "region": "",
-      "stance": "evangelical",
-      "flags": [],
-      "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.718062",
-      "extra": {
-        "provider": "google_news",
-        "query": "gospel music new song release",
-        "publisher": "Gospel Music Association"
-      }
-    },
-    {
       "title": "Tim Hughes Begins A New Creative Chapter With Integrity Music",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV21xcFdjZzJhWjIwU2IyRVhxbC1IcVBJZTZVemtialJpRG80eXFQWEFBX2xkbl82WGJJelhSbkFLcG55MERVTVAxMzNCMEVaWGVtbkpGWWQ0Y0doX1pZemJibHdseHVMaHp2RHUwUFE3alZITGF0VHhjMk5lWjFOYW9vM2VVYW1HSk14OElsdnd4YW96?oc=5",
       "category": "song",
@@ -987,7 +959,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.803695",
+      "fetched_at": "2026-10-30T07:07:12.469393",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
@@ -1015,7 +987,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.804384",
+      "fetched_at": "2026-10-30T07:07:12.470114",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
@@ -1076,6 +1048,34 @@
         "provider": "google_news",
         "query": "Christian worship music new album release",
         "publisher": "CCM Magazine"
+      }
+    },
+    {
+      "title": "The Museum of Christian & Gospel Music Launches New Website",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjRHUnJGWFd4R2NDZ0tXaFlpWDcwVzdScWV3Zy1ITHE4WHM2MVpjaE1TU3BVeFlZVk12WFFuaHlBaHJZRFF0am5FdXVDakI2UkE1Z2s4VlMyQ3FWSTM3blczZkVPdXJTTmNwNjdKQUF5cEItamVtX1QzNVJmR2Zfb1ZfejZyTXFFU3JZNnNSRQ?oc=5",
+      "category": "album",
+      "source": "Christian worship new album",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-08-05",
+      "summary": "The Museum of Christian & Gospel Music Launches New Website Gospel Music Association",
+      "summary_zh": "基督教和福音音乐博物馆推出新网站福音音乐协会",
+      "title_zh": "基督教和福音音乐博物馆推出新网站",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Gospel Music Association",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-30T07:07:12.469202",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian worship music new album release",
+        "publisher": "Gospel Music Association"
       }
     }
   ]
