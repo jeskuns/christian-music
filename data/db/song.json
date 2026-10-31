@@ -1,9 +1,37 @@
 {
   "category": "song",
   "label": "song",
-  "count": 24,
-  "updated_at": "2026-10-30T15:51:31.318517+08:00",
+  "count": 25,
+  "updated_at": "2026-10-31T11:27:33.518736+08:00",
   "articles": [
+    {
+      "title": "Singer Barakito Rodrigue teams up with Pastor Tumaini for new gospel song",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNRE9GZms4bzFLSHF6TWM3WUJ4VEJ2STh3eDVKV0lNTDNZMnNfV3NzTEFxd0lweHpwOW1Mc1ZuTk1uN21FSEV0alppcGdjMXh2U2JiUWFOYldOYmd1Z090SEhibGI1TXhxWExnb3B3X0dVTk5fbWpsMW1MbGZ1RmliRTBWbUtvcmxxQXJiZ3FONkl4MXdHTGxvcnBrUzduYlFUZFl4SnNuNEJSUlJGLXBnRkwxSkUxRkw1NzRNUFdORnVrRVN0MktUMFRBRWxES2lESGtIT20yUnRJdm1qLVRFdVZ0Z9IB4wFBVV95cUxNRE9GZms4bzFLSHF6TWM3WUJ4VEJ2STh3eDVKV0lNTDNZMnNfV3NzTEFxd0lweHpwOW1Mc1ZuTk1uN21FSEV0alppcGdjMXh2U2JiUWFOYldOYmd1Z090SEhibGI1TXhxWExnb3B3X0dVTk5fbWpsMW1MbGZ1RmliRTBWbUtvcmxxQXJiZ3FONkl4MXdHTGxvcnBrUzduYlFUZFl4SnNuNEJSUlJGLXBnRkwxSkUxRkw1NzRNUFdORnVrRVN0MktUMFRBRWxES2lESGtIT20yUnRJdm1qLVRFdVZ0Zw?oc=5",
+      "category": "song",
+      "source": "Gospel new song",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-30",
+      "summary": "Singer Barakito Rodrigue teams up with Pastor Tumaini for new gospel song The Standard Media Group",
+      "summary_zh": "歌手Barakito Rodrigue与Pastor Tumaini合作创作新福音歌曲The Standard Media Group",
+      "title_zh": "歌手Barakito Rodrigue与Tumaini牧师合作创作新福音歌曲",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "The Standard Media Group",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-10-31T03:27:28.045027",
+      "extra": {
+        "provider": "google_news",
+        "query": "gospel music new song release",
+        "publisher": "The Standard Media Group"
+      }
+    },
     {
       "title": "Eight more hymns added to ‘Hymns for Home and Church,’ including Christmas songs",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcURvRFJ4ampDNGFZVWRvQVJ6cGUtdzdzU2Z1aG9yVkE3aktOZ3dFYVdrbG8taFRwMEZMenppemVyT2VCOXV2ZGZXam9fZnFCUmhEN0xrTHkyYWdBM2Z4QXg4NXdabHR2SnVDTzZhV25RWXF5T1ltaU5XUEdIUU82bUw5dUNILVlCRDhWdEhaakhRZ1pTTlF4eWNnV3pxd2J1eDBKVU5IREg0aEZuMVFBSDFXYmVfYzQycnFsT1ZR?oc=5",
@@ -25,7 +53,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:07:12.530289",
+      "fetched_at": "2026-10-31T03:27:28.044499",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -361,7 +389,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:07:12.531196",
+      "fetched_at": "2026-10-31T03:27:28.045349",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -389,7 +417,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:07:12.530861",
+      "fetched_at": "2026-10-31T03:27:28.044861",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -417,7 +445,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:07:12.530669",
+      "fetched_at": "2026-10-31T03:27:28.044690",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -445,7 +473,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:07:12.531036",
+      "fetched_at": "2026-10-31T03:27:28.045189",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -473,7 +501,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:07:12.531356",
+      "fetched_at": "2026-10-31T03:27:28.045534",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -501,7 +529,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:07:12.531660",
+      "fetched_at": "2026-10-31T03:27:28.045691",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -529,7 +557,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:07:12.531809",
+      "fetched_at": "2026-10-31T03:27:28.045989",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -557,7 +585,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:07:12.531511",
+      "fetched_at": "2026-10-31T03:27:28.045842",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
