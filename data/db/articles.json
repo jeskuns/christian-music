@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-31T11:27:33.515147+08:00",
+  "updated_at": "2026-11-01T11:32:11.014854+08:00",
   "total": 40,
   "featured_count": 40,
   "categories": {
@@ -89,7 +89,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:32.836754",
+      "fetched_at": "2026-11-01T03:29:31.739841",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -117,7 +117,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:33.462414",
+      "fetched_at": "2026-11-01T03:29:32.329025",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -145,7 +145,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:34.608544",
+      "fetched_at": "2026-11-01T03:29:33.516317",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -173,7 +173,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:35.070500",
+      "fetched_at": "2026-11-01T03:29:33.819126",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -201,7 +201,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:35.293666",
+      "fetched_at": "2026-11-01T03:29:34.254502",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -229,7 +229,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:35.614487",
+      "fetched_at": "2026-11-01T03:29:34.488445",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -257,7 +257,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:35.855430",
+      "fetched_at": "2026-11-01T03:29:35.345668",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -285,7 +285,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:36.178137",
+      "fetched_at": "2026-11-01T03:29:35.695162",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -341,7 +341,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:36.558069",
+      "fetched_at": "2026-11-01T03:29:36.324800",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -369,7 +369,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:37.210859",
+      "fetched_at": "2026-11-01T03:29:36.917471",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -397,7 +397,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:32.328166",
+      "fetched_at": "2026-11-01T03:29:29.080638",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -425,7 +425,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:33.978178",
+      "fetched_at": "2026-11-01T03:29:30.873167",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -481,7 +481,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:34.711480",
+      "fetched_at": "2026-11-01T03:29:31.692717",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -509,7 +509,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:35.587448",
+      "fetched_at": "2026-11-01T03:29:32.893237",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -537,7 +537,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:36.455519",
+      "fetched_at": "2026-11-01T03:29:33.760912",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -565,7 +565,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:37.382289",
+      "fetched_at": "2026-11-01T03:29:34.635233",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -593,7 +593,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:49:09.679104",
+      "fetched_at": "2026-11-01T03:30:10.920485",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -621,7 +621,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:49:11.700920",
+      "fetched_at": "2026-11-01T03:30:11.308527",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -649,7 +649,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:49:13.413250",
+      "fetched_at": "2026-11-01T03:30:12.997414",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -691,12 +691,12 @@
       "source": "Christian worship new album",
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-10-15",
-      "summary": "New congregation-birthed songs capture the heart of the church worshiping together, ‘drawing people nearer to God’\nNEWS PROVIDED BY\nInfinity Concepts\nOct. 15, 2026\nNASHVILLE, Oct. 15, 2026 /Christian ",
-      "summary_zh": "新的会众歌曲捕捉了教会的心脏，一起敬拜， “让人们更接近神”\nNEWS PROVIDED BY\nInfinity Concepts\n2026年10月15日\n2026年10月15日，纳什维尔/克里斯蒂安",
+      "summary": "",
+      "summary_zh": "",
       "title_zh": "Hillsong Worship将于10月23日在新专辑发行前发行新现场歌曲",
-      "content": "New congregation-birthed songs capture the heart of the church worshiping together, ‘drawing people nearer to God’\nNEWS PROVIDED BY\nInfinity Concepts\nOct. 15, 2026\nNASHVILLE, Oct. 15, 2026 /Christian Newswire/ — Hillsong Worship, the group that introduced praise anthems “Shout to the Lord” and “What a Beautiful Name” to churches around the world and helped usher in a new worship movement, has announced it is releasing new live songs Oct. 23.\nThe songs — “Praise the Lord, Hallelujah, Amen,” “As You Are,” and “Flood” — are from a new live worship album, “Holy Is the Name,” set for release in February 2027. WATCH the trailer here.\n“Our pursuit of holiness begins with a revelation of who God is — that he is holy,” said Hillsong. “Our response must reach beyond the songs we sing and into the way we live, shaping every part of our lives as we become more like Christ.”\nThe new songs are already being sung at Hillsong churches around the globe — and the group hopes the songs will help local congregations beyond the Hillsong community “draw nearer to God.”\n“If I’m going to ask our congregation to sing a song it needs to not just be biblically correct, but it needs to be pointed at God,” said songwriter and worship leader Jad Gillies.\nAuthentic Worship\nInvolving worship team members from around the world, the new album is described as “songs of consecration and declarations of praise, and an invitation to lift our eyes and turn them toward God.”\n“I hope we never lose sight of the fact that we write new songs so that people can draw near to God,” Gillies said. “We want to give people the language to approach God and put him in the place he should be.” WATCH a brief clip here.\nHillsong’s aim is to keep worship simple and flowing from the congregation, Gillies said. “God is worthy to be praised. If we don’t (worship him), even the rocks will cry out.”\nBorn out of a local church in Sydney, Australia, Hillsong became a global multicultural phenomenon. With a church presence in more than 30 countries — including congregations in New York City and Los Angeles — Hillsong records songs in 32 languages.\nMEDIA: To arrange an interview with Jad Gillies and/or other members of the Hillsong Worship team, contact:\nDeWayne Hamby dewayne@infinityconcepts.com, (423) 505-0041 (text or phone)\nABOUT HILLSONG WORSHIP\nHillsong Worship is the praise-and-worship collective that began at Hillsong Church in Sydney, Australia, which now has churches in 36 countries. Formed in 1983, Hillsong Worship has released more than 40 albums and 300-plus songs that are sung by an estimated 50 million people each week in 60 languages. Its music has surpassed 15 billion streams, and it is the first and only Christian music channel on YouTube with more than 10 million subscribers.\nSOURCE Infinity Concepts\nCONTACT: DeWayne Hamby, 423-505-0041, dewayne@infinityconcepts.com",
+      "content": "",
       "content_zh": "",
-      "image": "https://www.christiannewswire.com/wp-content/uploads/Hillsong-Image.jpg",
+      "image": "",
       "author": "christiannewswire.com",
       "tags": [],
       "language": "en",
@@ -705,7 +705,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:49:13.601087",
+      "fetched_at": "2026-11-01T03:30:13.309828",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -1211,7 +1211,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:32.836754",
+      "fetched_at": "2026-11-01T03:29:31.739841",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -1239,7 +1239,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:33.462414",
+      "fetched_at": "2026-11-01T03:29:32.329025",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -1267,7 +1267,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:34.608544",
+      "fetched_at": "2026-11-01T03:29:33.516317",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -1295,7 +1295,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:35.070500",
+      "fetched_at": "2026-11-01T03:29:33.819126",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -1323,7 +1323,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:35.293666",
+      "fetched_at": "2026-11-01T03:29:34.254502",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -1351,7 +1351,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:35.614487",
+      "fetched_at": "2026-11-01T03:29:34.488445",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -1379,7 +1379,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:35.855430",
+      "fetched_at": "2026-11-01T03:29:35.345668",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -1407,7 +1407,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:36.178137",
+      "fetched_at": "2026-11-01T03:29:35.695162",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -1435,7 +1435,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:36.558069",
+      "fetched_at": "2026-11-01T03:29:36.324800",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -1463,7 +1463,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:37.210859",
+      "fetched_at": "2026-11-01T03:29:36.917471",
       "extra": {
         "provider": "gdelt",
         "query": "gospel music new song release",
@@ -1883,7 +1883,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:32.328166",
+      "fetched_at": "2026-11-01T03:29:29.080638",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -1911,7 +1911,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:33.978178",
+      "fetched_at": "2026-11-01T03:29:30.873167",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -1939,7 +1939,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:34.711480",
+      "fetched_at": "2026-11-01T03:29:31.692717",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -1967,7 +1967,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:35.587448",
+      "fetched_at": "2026-11-01T03:29:32.893237",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -1995,7 +1995,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:36.455519",
+      "fetched_at": "2026-11-01T03:29:33.760912",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -2023,7 +2023,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:48:37.382289",
+      "fetched_at": "2026-11-01T03:29:34.635233",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -2051,7 +2051,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:49:09.679104",
+      "fetched_at": "2026-11-01T03:30:10.920485",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -2079,7 +2079,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:49:11.700920",
+      "fetched_at": "2026-11-01T03:30:11.308527",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -2107,7 +2107,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:49:13.413250",
+      "fetched_at": "2026-11-01T03:30:12.997414",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
@@ -2121,12 +2121,12 @@
       "source": "Christian worship new album",
       "source_url": "https://news.google.com/rss/search",
       "published": "2026-10-15",
-      "summary": "New congregation-birthed songs capture the heart of the church worshiping together, ‘drawing people nearer to God’\nNEWS PROVIDED BY\nInfinity Concepts\nOct. 15, 2026\nNASHVILLE, Oct. 15, 2026 /Christian ",
-      "summary_zh": "新的会众歌曲捕捉了教会的心脏，一起敬拜， “让人们更接近神”\nNEWS PROVIDED BY\nInfinity Concepts\n2026年10月15日\n2026年10月15日，纳什维尔/克里斯蒂安",
+      "summary": "",
+      "summary_zh": "",
       "title_zh": "Hillsong Worship将于10月23日在新专辑发行前发行新现场歌曲",
-      "content": "New congregation-birthed songs capture the heart of the church worshiping together, ‘drawing people nearer to God’\nNEWS PROVIDED BY\nInfinity Concepts\nOct. 15, 2026\nNASHVILLE, Oct. 15, 2026 /Christian Newswire/ — Hillsong Worship, the group that introduced praise anthems “Shout to the Lord” and “What a Beautiful Name” to churches around the world and helped usher in a new worship movement, has announced it is releasing new live songs Oct. 23.\nThe songs — “Praise the Lord, Hallelujah, Amen,” “As You Are,” and “Flood” — are from a new live worship album, “Holy Is the Name,” set for release in February 2027. WATCH the trailer here.\n“Our pursuit of holiness begins with a revelation of who God is — that he is holy,” said Hillsong. “Our response must reach beyond the songs we sing and into the way we live, shaping every part of our lives as we become more like Christ.”\nThe new songs are already being sung at Hillsong churches around the globe — and the group hopes the songs will help local congregations beyond the Hillsong community “draw nearer to God.”\n“If I’m going to ask our congregation to sing a song it needs to not just be biblically correct, but it needs to be pointed at God,” said songwriter and worship leader Jad Gillies.\nAuthentic Worship\nInvolving worship team members from around the world, the new album is described as “songs of consecration and declarations of praise, and an invitation to lift our eyes and turn them toward God.”\n“I hope we never lose sight of the fact that we write new songs so that people can draw near to God,” Gillies said. “We want to give people the language to approach God and put him in the place he should be.” WATCH a brief clip here.\nHillsong’s aim is to keep worship simple and flowing from the congregation, Gillies said. “God is worthy to be praised. If we don’t (worship him), even the rocks will cry out.”\nBorn out of a local church in Sydney, Australia, Hillsong became a global multicultural phenomenon. With a church presence in more than 30 countries — including congregations in New York City and Los Angeles — Hillsong records songs in 32 languages.\nMEDIA: To arrange an interview with Jad Gillies and/or other members of the Hillsong Worship team, contact:\nDeWayne Hamby dewayne@infinityconcepts.com, (423) 505-0041 (text or phone)\nABOUT HILLSONG WORSHIP\nHillsong Worship is the praise-and-worship collective that began at Hillsong Church in Sydney, Australia, which now has churches in 36 countries. Formed in 1983, Hillsong Worship has released more than 40 albums and 300-plus songs that are sung by an estimated 50 million people each week in 60 languages. Its music has surpassed 15 billion streams, and it is the first and only Christian music channel on YouTube with more than 10 million subscribers.\nSOURCE Infinity Concepts\nCONTACT: DeWayne Hamby, 423-505-0041, dewayne@infinityconcepts.com",
+      "content": "",
       "content_zh": "",
-      "image": "https://www.christiannewswire.com/wp-content/uploads/Hillsong-Image.jpg",
+      "image": "",
       "author": "christiannewswire.com",
       "tags": [],
       "language": "en",
@@ -2135,7 +2135,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:49:13.601087",
+      "fetched_at": "2026-11-01T03:30:13.309828",
       "extra": {
         "provider": "gdelt",
         "query": "Christian worship music new album release",
