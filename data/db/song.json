@@ -2,7 +2,7 @@
   "category": "song",
   "label": "song",
   "count": 25,
-  "updated_at": "2026-11-01T11:32:11.017073+08:00",
+  "updated_at": "2026-11-02T11:38:31.977749+08:00",
   "articles": [
     {
       "title": "Singer Barakito Rodrigue teams up with Pastor Tumaini for new gospel song",
@@ -53,7 +53,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-31T03:27:28.044499",
+      "fetched_at": "2026-11-02T03:38:23.382966",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -445,7 +445,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-31T03:27:28.044690",
+      "fetched_at": "2026-11-02T03:38:23.383137",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -585,7 +585,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-31T03:27:28.045842",
+      "fetched_at": "2026-11-02T03:38:23.383289",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -641,7 +641,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.717415",
+      "fetched_at": "2026-11-02T03:38:23.383743",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -669,7 +669,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.717892",
+      "fetched_at": "2026-11-02T03:38:23.383440",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
@@ -677,15 +677,15 @@
       }
     },
     {
-      "title": "Tim Hughes Begins A New Creative Chapter With Integrity Music",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPV21xcFdjZzJhWjIwU2IyRVhxbC1IcVBJZTZVemtialJpRG80eXFQWEFBX2xkbl82WGJJelhSbkFLcG55MERVTVAxMzNCMEVaWGVtbkpGWWQ0Y0doX1pZemJibHdseHVMaHp2RHUwUFE3alZITGF0VHhjMk5lWjFOYW9vM2VVYW1HSk14OElsdnd4YW96?oc=5",
+      "title": "The Museum of Christian & Gospel Music Launches New Website",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjRHUnJGWFd4R2NDZ0tXaFlpWDcwVzdScWV3Zy1ITHE4WHM2MVpjaE1TU3BVeFlZVk12WFFuaHlBaHJZRFF0am5FdXVDakI2UkE1Z2s4VlMyQ3FWSTM3blczZkVPdXJTTmNwNjdKQUF5cEItamVtX1QzNVJmR2Zfb1ZfejZyTXFFU3JZNnNSRQ?oc=5",
       "category": "song",
       "source": "Gospel new song",
       "source_url": "https://news.google.com/rss/search",
-      "published": "2026-08-03",
-      "summary": "Tim Hughes Begins A New Creative Chapter With Integrity Music Gospel Music Association",
-      "summary_zh": "蒂姆·休斯（ Tim Hughes ）与诚信音乐福音音乐协会（ Integrity Music Gospel Music Association ）开启",
-      "title_zh": "蒂姆·休斯（ Tim Hughes ）以诚信音乐开启了新的创意篇章",
+      "published": "2026-08-05",
+      "summary": "The Museum of Christian & Gospel Music Launches New Website Gospel Music Association",
+      "summary_zh": "基督教和福音音乐博物馆推出新网站福音音乐协会",
+      "title_zh": "基督教和福音音乐博物馆推出新网站",
       "content": "",
       "content_zh": "",
       "image": "",
@@ -697,7 +697,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T04:28:53.718571",
+      "fetched_at": "2026-11-02T03:38:23.383584",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",

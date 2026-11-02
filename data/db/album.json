@@ -2,7 +2,7 @@
   "category": "album",
   "label": "album",
   "count": 15,
-  "updated_at": "2026-11-01T11:32:11.017871+08:00",
+  "updated_at": "2026-11-02T11:38:31.979189+08:00",
   "articles": [
     {
       "title": "Hillsong Worship's Jad Gillies reflects on church's fall, God's grace as band releases new music",
@@ -25,7 +25,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-31T03:27:27.985771",
+      "fetched_at": "2026-11-02T03:38:23.481114",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
@@ -333,7 +333,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-31T03:27:27.986432",
+      "fetched_at": "2026-11-02T03:38:23.481456",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
@@ -397,19 +397,19 @@
       }
     },
     {
-      "title": "The Museum of Christian & Gospel Music Launches New Website",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZjRHUnJGWFd4R2NDZ0tXaFlpWDcwVzdScWV3Zy1ITHE4WHM2MVpjaE1TU3BVeFlZVk12WFFuaHlBaHJZRFF0am5FdXVDakI2UkE1Z2s4VlMyQ3FWSTM3blczZkVPdXJTTmNwNjdKQUF5cEItamVtX1QzNVJmR2Zfb1ZfejZyTXFFU3JZNnNSRQ?oc=5",
+      "title": "Norman Lee Schaffer Believes a Christian Country Gospel Revival Is Coming — And He's Leading the Charge With Twang Worship Music Inc.",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPdHQ2alh4Y2NYZEhhRm1oMmtXNHpMVmVzcllfdHl4S21zR3AybXlYU1hKdl9hd2dORktoQ3RKMUFmYy1vT2haZjBIOGRxcUIxYlRfNHJiY1VMQWROWWNVQVltS2FjTFNBOG45TkRIWmNIWDc0U0w1Xzl6OTVoVEpTV2JGM2hmS2lyMWI1OFN5cDh1d2tIQ0JhdDV3RTlCdHkzS0xzTElUNjRNd1hlODA5Nnd0VHBUb3N3TnQ4dHNHbF9xRVNWWU5PMDF3OG5jdHZLRGRneWlkUjFNSEVmVFBVbEt1Q2J0aDZ5eGZ5RE93Uk1IMzBaOXpLQ2lOQlpMakQyOXFRV0p2VXJrLW9fQVlWZlh5ZzhxeUtCckZQSGVWN3c?oc=5",
       "category": "album",
       "source": "Christian worship new album",
       "source_url": "https://news.google.com/rss/search",
-      "published": "2026-08-05",
-      "summary": "The Museum of Christian & Gospel Music Launches New Website Gospel Music Association",
-      "summary_zh": "基督教和福音音乐博物馆推出新网站福音音乐协会",
-      "title_zh": "基督教和福音音乐博物馆推出新网站",
+      "published": "2026-08-06",
+      "summary": "Norman Lee Schaffer Believes a Christian Country Gospel Revival Is Coming — And He's Leading the Charge With Twang Worship Music Inc. JubileeCast",
+      "summary_zh": "Norman Lee Schaffer相信基督教乡村福音复兴即将到来—他正在带领Twang Worship Music Inc. JubileeCast",
+      "title_zh": "诺曼·李·沙弗（ Norman Lee Schaffer ）相信基督教乡村福音复兴即将到来—他正在领导Twang Worship Music Inc.",
       "content": "",
       "content_zh": "",
       "image": "",
-      "author": "Gospel Music Association",
+      "author": "JubileeCast",
       "tags": [],
       "language": "en",
       "country": "US",
@@ -417,11 +417,11 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-31T03:27:27.985585",
+      "fetched_at": "2026-11-02T03:38:23.482057",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
-        "publisher": "Gospel Music Association"
+        "publisher": "JubileeCast"
       }
     }
   ]

@@ -1,15 +1,15 @@
 {
-  "date": "2026-11-01",
-  "total": 36,
+  "date": "2026-11-02",
+  "total": 34,
   "categories": {
-    "album": 26,
+    "album": 24,
     "song": 10
   },
   "sources": {
-    "讚美之泉新作": 8,
+    "讚美之泉新作": 7,
     "華人基督教音樂新專輯": 8,
     "Gospel new song": 10,
-    "Christian worship new album": 10
+    "Christian worship new album": 9
   },
   "regions": {},
   "errors": []
