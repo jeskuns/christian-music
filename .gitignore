@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 .vercel
+
+# CI 组装的干净部署目录，不要入库
+_deploy

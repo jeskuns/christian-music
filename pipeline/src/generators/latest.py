@@ -18,7 +18,7 @@ class LatestGenerator:
     def __init__(self, db_dir: str, out_dir: str, template_dir: str):
         self.db_dir = db_dir
         self.out_dir = out_dir
-        self.env = Environment(loader=FileSystemLoader(template_dir))
+        self.env = Environment(loader=FileSystemLoader(template_dir), autoescape=True)
 
     @staticmethod
     def _article_date(a: dict) -> str:

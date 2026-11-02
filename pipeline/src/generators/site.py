@@ -97,7 +97,7 @@ class SiteGenerator:
                 "config", "sources.yaml",
             )
         self.sources_config = sources_config
-        self.env = Environment(loader=FileSystemLoader(template_dir))
+        self.env = Environment(loader=FileSystemLoader(template_dir), autoescape=True)
         self.db: Dict[str, Any] = {}
         self._load_db()
 

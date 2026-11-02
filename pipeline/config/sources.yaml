@@ -61,3 +61,60 @@ sources:
     extra:
       provider: gdelt
       query: "gospel music new song release"
+
+  # ==================== 新增：华人信仰聚集地（台/港/星/马/印尼/日韩） ====================
+  # country 会传给 Google News 的 gl/ceid（地区版位），所以 TW 拿台湾版、HK 拿港版。
+  - name: 台灣華人敬拜新專輯
+    url: https://news.google.com/rss/search
+    category: album
+    parser: news_search
+    language: zh
+    country: TW
+    max_items: 12
+    extra:
+      provider: google
+      query: "台灣 基督教 音樂 新專輯 敬拜"
+
+  - name: 讚美之泉與新心（星馬）
+    url: https://news.google.com/rss/search
+    category: album
+    parser: news_search
+    language: zh
+    country: SG
+    max_items: 10
+    extra:
+      provider: google
+      query: "讚美之泉 OR 新心音樂 新歌 OR 專輯"
+
+  - name: 香港福音音樂
+    url: https://news.google.com/rss/search
+    category: song
+    parser: news_search
+    language: zh
+    country: HK
+    max_items: 10
+    extra:
+      provider: google
+      query: "香港 基督教 歌曲 敬拜 新歌"
+
+  - name: 星馬與印尼華人詩歌
+    url: https://news.google.com/rss/search
+    category: song
+    parser: news_search
+    language: zh
+    country: MY
+    max_items: 10
+    extra:
+      provider: google
+      query: "馬來西亞 OR 印尼 OR 新加坡 華人 詩歌 敬拜"
+
+  - name: 日韓基督教音樂
+    url: https://news.google.com/rss/search
+    category: album
+    parser: news_search
+    language: en
+    country: JP
+    max_items: 8
+    extra:
+      provider: google
+      query: "Japanese Korean Christian worship music album release"

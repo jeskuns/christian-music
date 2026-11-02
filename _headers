@@ -2,3 +2,24 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
+
+# 站点由每日 CI 重生成、文件名不变：内容类一律 revalidate，靠 etag 走 304，避免线上看到旧数据。
+# Cloudflare 会把多个匹配规则的**同名**头用逗号拼接，因此下面的路径规则互斥，且 /* 不设 Cache-Control。
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.js
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.json
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.css
+  Cache-Control: public, max-age=0, must-revalidate
+
+# 头像与配图按编号命名、不覆盖，可长缓存。
+/avatars/*
+  Cache-Control: public, max-age=604800
+
+/images/*
+  Cache-Control: public, max-age=604800

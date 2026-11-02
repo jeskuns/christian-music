@@ -113,7 +113,11 @@ window.HISTORY_NOTES = [
 ];
 
 window.History = (function () {
-  function esc(s) { return s == null ? '' : String(s); }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({
+      '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+    }[c]));
+  }
   function eraHTML(e, i) {
     const imgs = e.img2
       ? `<div class="h-imgs"><img src="${esc(e.img)}" alt="${esc(e.title)}" loading="lazy"><img src="${esc(e.img2)}" alt="${esc(e.era)}" loading="lazy"></div>`

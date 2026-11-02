@@ -3,7 +3,9 @@
   const view = document.getElementById('view');
   const searchEl = document.getElementById('search');
   const searchWrap = document.getElementById('searchWrap');
-  const esc = s => (s == null ? '' : String(s));
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({
+    '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+  }[c]));
 
   let currentTab = 'home';   // home | eastwest | ranking
   let prevTab = 'home';      // 进入详情前的标签，用于返回
