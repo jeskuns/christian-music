@@ -1,9 +1,9 @@
-name: Daily Collect & Deploy
+name: Weekly Collect & Deploy
 
-# 每天 UTC 00:00 = 北京时间 08:00 自动采集、生成并发布到 Cloudflare Pages
+# 每周日 UTC 20:00 = 北京时间周一 04:00 自动采集、生成并发布到 Cloudflare Pages
 on:
   schedule:
-    - cron: "0 20 * * *"
+    - cron: "0 20 * * 0"
   workflow_dispatch:
 
 permissions:

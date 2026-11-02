@@ -10,6 +10,7 @@ import json
 import time
 import logging
 from typing import Dict, List
+from collections import Counter
 
 import requests
 
@@ -20,6 +21,18 @@ logger = logging.getLogger(__name__)
 
 # 判断文本是否已含中文
 CJK_RE = re.compile(r"[\u4e00-\u9fff]")
+
+
+def _is_degenerate(text: str) -> bool:
+    """检测神经翻译的「复读退化」输出（同一小片段高频重复）"""
+    if not text or len(text) < 60:
+        return False
+    t = re.sub(r"\s+", "", text)
+    if len(t) < 60:
+        return False
+    grams = Counter(t[i:i + 3] for i in range(len(t) - 2))
+    _, top = grams.most_common(1)[0]
+    return top / (len(t) - 2) > 0.2
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/120.0 Safari/537.36")
@@ -90,8 +103,9 @@ class Translator:
             return ""
 
         key = f"{src}:{text}"
-        if key in self.cache:
-            return self.cache[key]
+        cached = self.cache.get(key)
+        if cached is not None and not _is_degenerate(cached):
+            return cached
 
         result = ""
         # 长文本（正文摘抄）直走本地离线翻译，避免云端接口 500 字符限制与配额
@@ -110,25 +124,11 @@ class Translator:
         if not result and self.use_offline:
             result = self._argos_translate(text, src)
 
-        if result:
+        if result and not _is_degenerate(result):
             self.cache[key] = result
         return result
 
     # ---------- 离线翻译（argos-translate，本地运行、无配额） ----------
-    def _pip_install_argos(self) -> bool:
-        """按需安装离线翻译库（仅当云端配额用尽时触发，平时不装，保持运行轻量）"""
-        import subprocess
-        import sys
-        logger.info("云端翻译配额用尽，按需安装离线翻译库 argostranslate（仅此一次，较重）…")
-        try:
-            subprocess.check_call(
-                [sys.executable, "-m", "pip", "install", "--no-cache-dir", "argostranslate"]
-            )
-            return True
-        except Exception as e:
-            logger.warning(f"pip 安装 argostranslate 失败: {e}")
-            return False
-
     def _get_argos(self, src: str = "en"):
         """获取指定源语言的 Argos 翻译对象（按需下载模型）"""
         if not self.use_offline:
@@ -138,16 +138,9 @@ class Translator:
         try:
             import argostranslate.package as argos_pkg
             import argostranslate.translate as argos_tr
-        except ImportError:
-            if self._pip_install_argos():
-                try:
-                    import argostranslate.package as argos_pkg
-                    import argostranslate.translate as argos_tr
-                except Exception as e:
-                    logger.warning(f"argos 安装后仍无法导入，放弃离线翻译: {e}")
-                    return None
-            else:
-                return None
+        except ImportError as e:
+            logger.warning(f"argostranslate 未安装，离线翻译不可用: {e}")
+            return None
 
         try:
             from_code = src
