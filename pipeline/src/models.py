@@ -41,7 +41,9 @@ class Article:
         return hashlib.sha256(key).hexdigest()[:16]
 
     def to_dict(self) -> Dict[str, Any]:
-        return asdict(self)
+        d = asdict(self)
+        d["id"] = self.id
+        return d
 
     def to_json(self, ensure_ascii: bool = False) -> str:
         return json.dumps(self.to_dict(), ensure_ascii=ensure_ascii, default=str)
