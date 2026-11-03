@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -31,6 +33,7 @@ jobs:
         run: pip install -r pipeline/requirements.txt
 
       - name: Collect sources and build latest
+        id: collect
         run: python pipeline/run.py full --workers 8
 
       - name: Setup Node
@@ -61,8 +64,9 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
+      # 采集失败时不提交，避免把半成品输出推上仓库
       - name: Commit refreshed content
-        if: always()
+        if: steps.collect.outcome == 'success'
         run: |
           git config user.name "ChristianMusic Bot"
           git config user.email "bot@users.noreply.github.com"
@@ -71,5 +75,17 @@ jobs:
             echo "No content changes to commit"
           else
             git commit -m "chore: daily auto update $(date -u +%Y-%m-%d)"
-            git push
+            pushed=false
+            for attempt in 1 2 3; do
+              if git pull --rebase origin main && git push origin main; then
+                pushed=true
+                break
+              fi
+              echo "回推被拒（第 ${attempt} 次），5 秒后重试…"
+              sleep 5
+            done
+            if [ "$pushed" != true ]; then
+              echo "::error::刷新内容未能推回仓库（站点已部署成功，仅仓库数据未更新）"
+              exit 1
+            fi
           fi
