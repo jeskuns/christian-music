@@ -1,9 +1,96 @@
 {
   "category": "album",
   "label": "album",
-  "count": 15,
-  "updated_at": "2026-11-02T11:38:31.979189+08:00",
+  "count": 19,
+  "updated_at": "2026-11-03T12:20:29.190364+08:00",
   "articles": [
+    {
+      "title": "Beloved Christian Hymns Join New Latter-day Saint Hymnbook as Church Unveils Official Cover",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZVd6M1Jfb2N5LWVSWUFSMW80VHBtaGFLeGp4OXh3eFBNY3ItV0tPbFJBcjRjU3lNeDBzaXZtVXhOMW04WU1pRF8ySXlQTlJyR0NSVzZNN2JGMG9MZ1EtdEdwbkQxXzRXUmtPTGtTZDNjTWpUWXNEdWpSbTBodi1uTWJKQ1hVVFVTX1gxTG9qaWszSEQtQ0RBS3M3VlJKVXV0VzdxbmdOSUptZmhfaDdqRVBrSlp1YXdmbENNd3N2UQ?oc=5",
+      "category": "album",
+      "source": "日韓基督教音樂",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-30",
+      "summary": "Beloved Christian Hymns Join New Latter-day Saint Hymnbook as Church Unveils Official Cover Meridian Magazine",
+      "summary_zh": "心爱的基督徒赞美诗加入新的后期圣徒赞美诗集，教会揭幕官方封面子午线杂志",
+      "title_zh": "心爱的基督徒赞美诗加入新的后期圣徒赞美诗集，教会揭开官方封面",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Meridian Magazine",
+      "tags": [],
+      "language": "en",
+      "country": "JP",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-03T04:18:56.082296",
+      "extra": {
+        "provider": "google_news",
+        "query": "Japanese Korean Christian worship music album release",
+        "publisher": "Meridian Magazine"
+      },
+      "id": "f2bb65510a160b3a"
+    },
+    {
+      "title": "Digital devotional explores history behind beloved hymns on new Liberty Worship Collective album",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ25HY2NfeEFVcFBPSUNNb1RVNXh6eldOVDZpc1Z4Wkc4OUE0bWl6ZjMxcEVXMjBfVWxBUWE5TFBNQ0ZDcldvVGc2cWRDWWlVOWFtb243N2xlMThXUl9JMDNCVUE5RF95eEQ0NW1DcGFtdHRkN0dkWTdnTEZvRk5Jc0JMbFhiRjREZGVmZENBRFcyb3lyb0Z5RTFaNmc2YTJmdzdzYzF3UGZKN2pFU1ZqSUZQdVlrbEd3WGJfWDE2X3dlQ0RkRlJJN1VvSzhQcG1wVlhF?oc=5",
+      "category": "album",
+      "source": "Christian worship new album",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-30",
+      "summary": "Digital devotional explores history behind beloved hymns on new Liberty Worship Collective album Liberty University",
+      "summary_zh": "在Liberty Worship Collective新专辑《Liberty University》中，数字灵修探索心爱的赞美诗背后的历史",
+      "title_zh": "在Liberty Worship Collective新专辑中，数字灵修探索心爱的赞美诗背后的历史",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Liberty University",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-03T04:19:16.357367",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian worship music new album release",
+        "publisher": "Liberty University"
+      },
+      "id": "a5d1c5bed95367d0"
+    },
+    {
+      "title": "‘Be Thou My Vision’ and ‘O Come, O Come, Emmanuel’ Included in Latest Release for New Hymnbook",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcGxzMFVkd0hsUDNmVU93TlA4TXd3UHMtV1htT3BtXzRpTlA3YVpnaDU2ajRVVERpbTA2M1BMeFZUQkc1cFlkTjJWcGZzcEhyM2FBRnRibUpqRXRXcWlWTGlfY3hkTmphTmtNWFlzNUI4aEtxekpKTWlUT2NnTmFPYVVVdkhkWDZrektGVG5fX0Y5bk9QdGVQVk9Jam1YQU8tOFVZXw?oc=5",
+      "category": "album",
+      "source": "日韓基督教音樂",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-29",
+      "summary": "‘Be Thou My Vision’ and ‘O Come, O Come, Emmanuel’ Included in Latest Release for New Hymnbook newsroom.churchofjesuschrist.org",
+      "summary_zh": "“Be Thou My Vision”和“O Come, O Come, Emmanuel”包含在新赞美诗集newsroom.churchofjesuschrist.org的最新版本中",
+      "title_zh": "“Be Thou My Vision”和“O Come, O Come, Emmanuel”包含在新圣诗集的最新版本中",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "newsroom.churchofjesuschrist.org",
+      "tags": [],
+      "language": "en",
+      "country": "JP",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-03T04:18:56.082056",
+      "extra": {
+        "provider": "google_news",
+        "query": "Japanese Korean Christian worship music album release",
+        "publisher": "newsroom.churchofjesuschrist.org"
+      },
+      "id": "c284038cbec1205e"
+    },
     {
       "title": "Hillsong Worship's Jad Gillies reflects on church's fall, God's grace as band releases new music",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd3JBQ0xiWlV4dU51M1ZiODljOEVCYWo5WFFiZy1td0VacWRoWmI5R2Y0WVlHU0lnT3Qzc2NWblhfamwtUFBZbGlXajJacjhvT0VSZ3FWYU5HOHNhTzdaVUNyeWlLeHdudEJMRE5WV25xRFlhNEhYVmNLSGh3YkVzZVpMOTRVdUpTSjAyYWdGdlpUaDBGLV9sME5Hbw?oc=5",
@@ -285,6 +372,35 @@
       }
     },
     {
+      "title": "2027 Youth Theme Website, Logo, Music Album Released",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdGdlV2JkT0hlRWhJQUxjWGVUYWJ3c0hhY2NFbF84SzRQSEpjU3dOVUVZWlNsOFhuU09BOXRMbExCdHFLM2IzejJLb0lpQXp1X1JEaG1JWm1ETGNJWWFLMEFtaDRWRmFfUFZGTmhPWXlSd3ZaMlB4SjFmTTBrRzVVb2xGcG51OUt2eVo0am9NeW9QQld2cGhONVZfMFFsQlIxa1pTM28yeUF3NVFrd29abXVBRGw1a2pUQU5nTU1CZjVLOFNleS1keGU0c3NXcWhRNWI4TFhmc3Vnbm5sWUtXNVZtZnNQTWR0SzRhY3h0ZXhyb0dkWnR2RjlacEU?oc=5",
+      "category": "album",
+      "source": "日韓基督教音樂",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-16",
+      "summary": "2027 Youth Theme Website, Logo, Music Album Released newsroom.churchofjesuschrist.org",
+      "summary_zh": "2027年青年主题网站、徽标、音乐专辑发布newsroom.churchofjesuschrist.org",
+      "title_zh": "2027年青年主题网站、徽标、音乐专辑发布",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "newsroom.churchofjesuschrist.org",
+      "tags": [],
+      "language": "en",
+      "country": "JP",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-03T04:18:56.082480",
+      "extra": {
+        "provider": "google_news",
+        "query": "Japanese Korean Christian worship music album release",
+        "publisher": "newsroom.churchofjesuschrist.org"
+      },
+      "id": "17ccc30cf3e8d9dd"
+    },
+    {
       "title": "Hillsong Worship to Release New Live Songs Oct . 23 Ahead of New Album",
       "url": "https://www.christiannewswire.com/hillsong-worship-to-release-new-live-songs-oct-23-ahead-of-new-album/",
       "category": "album",
@@ -361,12 +477,13 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:42:59.479317",
+      "fetched_at": "2026-11-03T04:19:16.357889",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
         "publisher": "The Vindicator"
-      }
+      },
+      "id": "c4e0eaea48fa0e89"
     },
     {
       "title": "The 36-Track Indie Rock Worship Album That Defies the Algorithm",
@@ -389,12 +506,13 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T03:42:59.478993",
+      "fetched_at": "2026-11-03T04:19:16.357535",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
         "publisher": "CCM Magazine"
-      }
+      },
+      "id": "130a32a0f7d84cdb"
     },
     {
       "title": "Norman Lee Schaffer Believes a Christian Country Gospel Revival Is Coming — And He's Leading the Charge With Twang Worship Music Inc.",

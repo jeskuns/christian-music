@@ -1,15 +1,21 @@
 {
-  "date": "2026-11-02",
-  "total": 34,
+  "date": "2026-11-03",
+  "total": 64,
   "categories": {
-    "album": 24,
-    "song": 10
+    "song": 21,
+    "album": 43
   },
   "sources": {
+    "香港福音音樂": 6,
     "讚美之泉新作": 7,
+    "讚美之泉與新心（星馬）": 1,
+    "台灣華人敬拜新專輯": 10,
+    "日韓基督教音樂": 7,
+    "星馬與印尼華人詩歌": 4,
     "華人基督教音樂新專輯": 8,
-    "Gospel new song": 10,
-    "Christian worship new album": 9
+    "基督教新歌發布": 1,
+    "Christian worship new album": 10,
+    "Gospel new song": 10
   },
   "regions": {},
   "errors": []
