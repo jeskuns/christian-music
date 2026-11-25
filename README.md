@@ -2,7 +2,7 @@
 
 华语与全球基督教音乐人排行榜静态站点，纯前端、零依赖，托管于 Cloudflare Pages。
 
-线上地址：**https://jeskuns-christian-music.pages.dev**
+线上地址：**https://christian-music.pages.dev**（GitHub Actions 当前部署的 Pages 项目；旧域名 `jeskuns-christian-music.pages.dev` 仍可访问，2026-11-20 实测两个都是 200）
 
 ## 目录结构
 
@@ -50,7 +50,7 @@ git push
 ```
 
 - 部署目录：仓库根目录 `.`
-- Pages 项目名：`jeskuns-christian-music`
+- Pages 项目名：`christian-music`（旧项目 `jeskuns-christian-music` 仍在线）
 - 仓库 Secrets：`CLOUDFLARE_EMAIL` / `CLOUDFLARE_API_KEY` / `CLOUDFLARE_ACCOUNT_ID`
 - 运行环境：Node 22（wrangler 要求 Node ≥ 22）
 
