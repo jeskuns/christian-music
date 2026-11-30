@@ -2,7 +2,7 @@
   "category": "album",
   "label": "album",
   "count": 33,
-  "updated_at": "2026-11-23T08:40:43.078381+08:00",
+  "updated_at": "2026-11-30T09:48:26.116712+08:00",
   "articles": [
     {
       "title": "Календарь на 21 ноября : праздники , фаза Луны , знак зодиака , именины и дни рождения знаменитостей",
@@ -489,7 +489,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-15T23:43:24.824166",
+      "fetched_at": "2026-11-30T01:46:38.722723",
       "extra": {
         "provider": "google_news",
         "query": "Japanese Korean Christian worship music album release",
@@ -921,12 +921,13 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-02T03:38:23.481456",
+      "fetched_at": "2026-11-30T01:48:04.207666",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
         "publisher": "JubileeCast"
-      }
+      },
+      "id": "644064778994db74"
     },
     {
       "title": "Korean Christian broadcaster that carried gospel into North Korea marks 70 years",
@@ -949,7 +950,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-11-15T23:43:24.824298",
+      "fetched_at": "2026-11-30T01:46:38.722918",
       "extra": {
         "provider": "google_news",
         "query": "Japanese Korean Christian worship music album release",

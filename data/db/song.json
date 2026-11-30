@@ -1,9 +1,38 @@
 {
   "category": "song",
   "label": "song",
-  "count": 48,
-  "updated_at": "2026-11-23T08:40:43.076181+08:00",
+  "count": 53,
+  "updated_at": "2026-11-30T09:48:26.113709+08:00",
   "articles": [
+    {
+      "title": "2026年史丹顿岛基督闽恩教会特别感恩节聚会_苏里南_新闻",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ibjZ4bHg5YmI0bGpBU2RGN1lkZmxFTUpuMXNpMWI5dERJdmRuZ1BkWUdLbTE3NmxwWXNkYzVOQnZRTGluVEcxcndSTEFUalZQZE9raUtCT3FfanZDSUE?oc=5",
+      "category": "song",
+      "source": "星馬與印尼華人詩歌",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-28",
+      "summary": "2026年史丹顿岛基督闽恩教会特别感恩节聚会_苏里南_新闻 华人头条",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "华人头条",
+      "tags": [],
+      "language": "zh",
+      "country": "MY",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-30T01:46:38.944092",
+      "extra": {
+        "provider": "google_news",
+        "query": "馬來西亞 OR 印尼 OR 新加坡 華人 詩歌 敬拜",
+        "publisher": "华人头条"
+      },
+      "id": "aeedabf74a4b75b5"
+    },
     {
       "title": "Какой сегодня праздник : 23 ноября 2026 года",
       "url": "https://news.mail.ru/society/73195612/",
@@ -148,6 +177,35 @@
         "domain": "kmhk.com"
       },
       "id": "b665d15636ed0dba"
+    },
+    {
+      "title": "「許多人會讓你失望，但神永遠不會」HILLSONG走過醜聞風暴 首發新歌宣告上帝是誰",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9XT3FnVUtMc20xNUY5OUdGUjRnaTE1S0o4bkRyMWpoSVRSR25sejFlQXg1dmU2Y3Y1cGp3dmhoZDBHdDVROXRISzVsaTlvSEtKSDhsWk5Ea3Jhdw?oc=5",
+      "category": "song",
+      "source": "香港福音音樂",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-17",
+      "summary": "「許多人會讓你失望，但神永遠不會」HILLSONG走過醜聞風暴 首發新歌宣告上帝是誰 基督日報",
+      "summary_zh": "",
+      "title_zh": "",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "基督日報",
+      "tags": [],
+      "language": "zh",
+      "country": "HK",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-30T01:46:38.483090",
+      "extra": {
+        "provider": "google_news",
+        "query": "香港 基督教 歌曲 敬拜 新歌",
+        "publisher": "基督日報"
+      },
+      "id": "92bc5313b91d29e3"
     },
     {
       "title": "Richard Sterban , longtime Oak Ridge Boys member known for Elvira solo , dies at 83",
@@ -875,6 +933,35 @@
       }
     },
     {
+      "title": "Forrest Frank Announces New Album feat. Christian Music Allstars",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSWRPRlA0U3RVOC1CU3haNjdhcThnVTVCOFZpWEFmb01GRjg4ZllDY0I1MEtnQ2FpeGVFYVlsV1VKWktoUDBQOXp3SDNkT2tFX1JWamlHNGVRQ00wbld5TGlPX0ZBUExYNUc3MWhVTF9WUDg2QUl2Z2dkeGxWc0dZY2Y4WEZkRFBHR21ack5VenY1eFBwUkpHdGRjZjEwUQ?oc=5",
+      "category": "song",
+      "source": "Gospel new song",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-28",
+      "summary": "Forrest Frank Announces New Album feat. Christian Music Allstars CCM Magazine",
+      "summary_zh": "Forrest Frank宣布将推出新专辑，基督教音乐全明星《CCM》杂志",
+      "title_zh": "Forrest Frank宣布将推出新专辑，联手多位基督教音乐明星",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "CCM Magazine",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-30T01:47:56.862256",
+      "extra": {
+        "provider": "google_news",
+        "query": "gospel music new song release",
+        "publisher": "CCM Magazine"
+      },
+      "id": "246cb65c6c3bc1c8"
+    },
+    {
       "title": "This Day in Hip - Hop and R & B History : October 25",
       "url": "https://power98fm.com/2026/10/25/this-day-in-hip-hop-and-rb-history-october-25/",
       "category": "song",
@@ -1097,12 +1184,13 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-10-30T07:07:12.530492",
+      "fetched_at": "2026-11-30T01:47:56.862429",
       "extra": {
         "provider": "google_news",
         "query": "gospel music new song release",
         "publisher": "Paste Magazine"
-      }
+      },
+      "id": "e85430fadb641f9f"
     },
     {
       "title": "Kid Rock Adds Lil Wayne to Christian Album, Moves Eminem to Different Song",
@@ -1383,6 +1471,64 @@
         "query": "gospel music new song release",
         "publisher": "Taste of Country"
       }
+    },
+    {
+      "title": "Kid Rock Announces Christian Music Album Featuring Eminem Collaboration",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcDFLTmw2STBKUEZrdTRoZ2FPYU5mYjJOak9FOWNXYnNvRWh1M1Q2cTVfTzNnRmJ0Y2J6OXhQRUlqbEROX3U5dktCY0huRm5kUV9Za2RIb0lndzhnbVJtdWk1UDBtZVFUNUtUbHVEU1pMUHF4VXNVMHBSeXZfV2ZZeEFaeUx5eTA?oc=5",
+      "category": "song",
+      "source": "Gospel new song",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-01",
+      "summary": "Kid Rock Announces Christian Music Album Featuring Eminem Collaboration Consequence of Sound",
+      "summary_zh": "基德·罗克宣布将推出基督教音乐专辑，其中有与埃米纳姆合作的歌曲《Consequence of Sound》",
+      "title_zh": "基德·罗克宣布将推出与埃米纳姆合作的基督教音乐专辑",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Consequence of Sound",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-30T01:47:56.863074",
+      "extra": {
+        "provider": "google_news",
+        "query": "gospel music new song release",
+        "publisher": "Consequence of Sound"
+      },
+      "id": "b82fd2c3fb95c26e"
+    },
+    {
+      "title": "New music features added to the Gospel Library app",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbUNBWENHS3l5UUxfbGVXMXBwOUtrRDF5WVZiTEVScGc3QW11Z0xGQnlBZ2MwZ2Rra09JVjhBUnMtNERNbDlNN1lXZUVqQTk2NXgyOHlFQ05QU055dWVjVlJYWUxOaGQ0dmxCWmg3WXFINDMzbmNSYmVHcGx2VEMwQlBoNlRSbTBSX1U5V0tMVHpnZlk0SDZuT0RlVFpGMVFLX19ydUFWQmFOTWV1NG9UQjA4anFaZw?oc=5",
+      "category": "song",
+      "source": "Gospel new song",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-09-22",
+      "summary": "New music features added to the Gospel Library app Church News",
+      "summary_zh": "福音图书馆应用新增音乐功能 教会新闻",
+      "title_zh": "福音图书馆应用新增音乐功能",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Church News",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-11-30T01:47:56.862590",
+      "extra": {
+        "provider": "google_news",
+        "query": "gospel music new song release",
+        "publisher": "Church News"
+      },
+      "id": "a3ab39f7fc22ab2c"
     }
   ]
 }
