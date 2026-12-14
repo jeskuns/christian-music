@@ -1,8 +1,8 @@
 {
   "category": "album",
   "label": "album",
-  "count": 33,
-  "updated_at": "2026-12-07T09:45:28.071010+08:00",
+  "count": 34,
+  "updated_at": "2026-12-14T16:56:48.464362+08:00",
   "articles": [
     {
       "title": "Календарь на 21 ноября : праздники , фаза Луны , знак зодиака , именины и дни рождения знаменитостей",
@@ -460,7 +460,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:43:00.875173",
+      "fetched_at": "2026-12-14T08:54:09.066383",
       "extra": {
         "provider": "google_news",
         "query": "Japanese Korean Christian worship music album release",
@@ -576,7 +576,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:44:22.283633",
+      "fetched_at": "2026-12-14T08:55:29.975025",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
@@ -873,6 +873,35 @@
       "id": "17ccc30cf3e8d9dd"
     },
     {
+      "title": "2027 Youth Theme Website, Logo, Music Album Released",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaUhCZXRVd0J3MWxER1o3eVNSd1MtakVQR29uYVA5eUF4RGhuMndUbzMtRHB3MnBEMHJrTEhiRElUWW92S09acl9UNGF5RURPY3p2cjViRkVpYUVBbkNITmY1MVIyRVBwRHRNcGl3cFZLUldFdERNWWVIWnpMR0tTUlV1RVFvSjlCZ2dqS2NrY3R2SlU2azVzWk9nWTNGRTJt?oc=5",
+      "category": "album",
+      "source": "日韓基督教音樂",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-10-16",
+      "summary": "2027 Youth Theme Website, Logo, Music Album Released newsroom.churchofjesuschrist.org",
+      "summary_zh": "2027年青年主题网站、徽标、音乐专辑发布newsroom.churchofjesuschrist.org",
+      "title_zh": "2027年青年主题网站、徽标、音乐专辑发布",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "newsroom.churchofjesuschrist.org",
+      "tags": [],
+      "language": "en",
+      "country": "JP",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-14T08:54:09.066071",
+      "extra": {
+        "provider": "google_news",
+        "query": "Japanese Korean Christian worship music album release",
+        "publisher": "newsroom.churchofjesuschrist.org"
+      },
+      "id": "d16fd2d7260a7915"
+    },
+    {
       "title": "Hillsong Worship to Release New Live Songs Oct . 23 Ahead of New Album",
       "url": "https://www.christiannewswire.com/hillsong-worship-to-release-new-live-songs-oct-23-ahead-of-new-album/",
       "category": "album",
@@ -922,7 +951,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-07T01:44:22.284456",
+      "fetched_at": "2026-12-14T08:55:29.975182",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
