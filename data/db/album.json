@@ -1,9 +1,38 @@
 {
   "category": "album",
   "label": "album",
-  "count": 34,
-  "updated_at": "2026-12-14T16:56:48.464362+08:00",
+  "count": 37,
+  "updated_at": "2026-12-21T07:02:40.695085+08:00",
   "articles": [
+    {
+      "title": "Best Christian Music of 2026",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKcVIzM1U4RkQ4d19rdk9aTVpld0JOMU1YZlVScVFYVWFvdkxKOFoxU193LWtXTl9Tc2FqNFN3cFUtTnRCV2d1UG1DT2lTNlVrZ3pSTXkzd3hrU2Vxamprc01LdmR5SGJnX1UxVS1kVnFPTnlzQVFXUg?oc=5",
+      "category": "album",
+      "source": "Christian worship new album",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-12-15",
+      "summary": "Best Christian Music of 2026 The Gospel Coalition",
+      "summary_zh": "2026 年最佳基督教音乐《福音联盟》",
+      "title_zh": "2026 年最佳基督教音乐",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "The Gospel Coalition",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:02:24.576506",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian worship music new album release",
+        "publisher": "The Gospel Coalition"
+      },
+      "id": "fd2151b74dd6ee68"
+    },
     {
       "title": "Календарь на 21 ноября : праздники , фаза Луны , знак зодиака , именины и дни рождения знаменитостей",
       "url": "https://news.mail.ru/society/73180580/",
@@ -61,6 +90,35 @@
         "domain": "sirp.ee"
       },
       "id": "242b0df11a5087d8"
+    },
+    {
+      "title": "Phil Wickham Set to Perform for Fox News Christmas Tree Lighting On Friday",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVXEzZVIyMjhVTUQzOXJRRGs3clNFX1E2NHpDMHo4OHY1YnoxXzc0SFlzYjVYekg0Z1kzNmJCR0YzTUQ5OU1UMjBHNDdjdnpaVFFqMlJ3QktrLTlOcVVybklycEZUU1UtTFBmcFhubkJCZnk1UmJ0bGZOZFpIUkdNX0RUOXZUcUlfQlZ4aVVSTFdNUnpqaHBaQmFwSG5sdV9pb2J2bHB3?oc=5",
+      "category": "album",
+      "source": "Christian worship new album",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-17",
+      "summary": "Phil Wickham Set to Perform for Fox News Christmas Tree Lighting On Friday Gospel Music Association",
+      "summary_zh": "Phil Wickham将于周五在福克斯新闻圣诞树亮灯仪式上献唱福音音乐协会",
+      "title_zh": "菲尔·威克姆（Phil Wickham）将于周五在福克斯新闻圣诞树亮灯仪式上献唱",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "Gospel Music Association",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:02:24.577531",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian worship music new album release",
+        "publisher": "Gospel Music Association"
+      },
+      "id": "87718b3e9b1b0f7a"
     },
     {
       "title": "7 Christian Apps Every Small Group Leader Should Have",
@@ -382,6 +440,35 @@
       "id": "058b05eda2bb09df"
     },
     {
+      "title": "LO Worship Releases New Live Album 'The Drought Is Over (From LO Conference)'",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVWwxZHVNanNnV1V4Ry1XSEUtZHVhaGNNdllCWkl1ejJySFRwUU1Sd3duNU5RbG8yM2lneHdvRkY3LTljcVZGSFl1VFc3UFd2ZFdXNWJ6V19FYWVpNTlTaTJpUk9FOERweGZub29MZVZLRmdITkpZcTZIWDM4OF9jUjd2Y0tZVFBpY053TFFYelBkMjAwWjhSTGlrV3l0NXVPcVlmYjFrY0pTLW9zQUczS0RFWQ?oc=5",
+      "category": "album",
+      "source": "Christian worship new album",
+      "source_url": "https://news.google.com/rss/search",
+      "published": "2026-11-06",
+      "summary": "LO Worship Releases New Live Album 'The Drought Is Over (From LO Conference)' GodTube.com",
+      "summary_zh": "LO Worship 发布新现场专辑《The Drought Is Over (From LO Conference)》GodTube.com",
+      "title_zh": "LO Worship发布全新现场专辑《The Drought Is Over (From LO Conference)》",
+      "content": "",
+      "content_zh": "",
+      "image": "",
+      "author": "GodTube.com",
+      "tags": [],
+      "language": "en",
+      "country": "US",
+      "region": "",
+      "stance": "evangelical",
+      "flags": [],
+      "priority": 2,
+      "fetched_at": "2026-12-20T23:02:24.577062",
+      "extra": {
+        "provider": "google_news",
+        "query": "Christian worship music new album release",
+        "publisher": "GodTube.com"
+      },
+      "id": "660bc1eda19d3148"
+    },
+    {
       "title": "新頌敬拜團重新出發 敬拜領袖：會眾愛上帝帶領事工迎向新篇章",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFNGFlLXlLcU1sV3JnXzZwdktLeHBSQzZhTktaWnpyLVN0NGMxMjRUcUF2QnhzbE5FcHJFWURtTFYtQVBoMmdRYmRSUEJsbVFrQ3phSDI2dDNKYlR3ODI1cWRFeTlIaV9ibmc?oc=5",
       "category": "album",
@@ -460,7 +547,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:54:09.066383",
+      "fetched_at": "2026-12-20T23:00:54.922956",
       "extra": {
         "provider": "google_news",
         "query": "Japanese Korean Christian worship music album release",
@@ -576,7 +663,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:55:29.975025",
+      "fetched_at": "2026-12-20T23:02:24.576891",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
@@ -893,7 +980,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:54:09.066071",
+      "fetched_at": "2026-12-20T23:00:54.922770",
       "extra": {
         "provider": "google_news",
         "query": "Japanese Korean Christian worship music album release",
@@ -951,7 +1038,7 @@
       "stance": "evangelical",
       "flags": [],
       "priority": 2,
-      "fetched_at": "2026-12-14T08:55:29.975182",
+      "fetched_at": "2026-12-20T23:02:24.577875",
       "extra": {
         "provider": "google_news",
         "query": "Christian worship music new album release",
